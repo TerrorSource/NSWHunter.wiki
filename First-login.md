@@ -29,8 +29,23 @@ After the first login the panel opens on **Settings > Connect** and says in a ye
 
 ## Forgot your password
 
-Stop the container, remove the line `PANEL_PASSWORD` from `/data/settings.json` and start it again. NSWHunter makes up a new password and writes it to the log, as at the first start.
+Put an empty file named `reset-password` in the data folder (the folder on your server that is `/data` in the
+container) and restart the container:
+
+```bash
+touch /path/to/nswhunter/data/reset-password
+```
+
+NSWHunter then makes up a new password and writes it to the log, as at the first start, **with your username**.
+Log in with it and choose a password of your own. The file is removed by itself, everyone who was logged in is
+logged out, and every other setting stays as it was.
 
 ## Lost the phone of your two-step login
 
-Stop the container, remove the line `TOTP_SECRET` from `/data/settings.json` and start it again. Logging in then takes the password alone; set two-step login up again under **Settings > General**. See [Security](Security).
+The same file does this too: it also switches two-step login off. Set it up again under **Settings > General**. See
+[Security](Security).
+
+## Not sure what your username is
+
+The log of the container says it when a password is made up, and it is in `settings.json` in the data folder, as
+`PANEL_USER`.

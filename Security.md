@@ -16,7 +16,9 @@ How the panel is locked, and the locks you can add. Everything on this page is u
 The panel always has a login. It has a login screen of its own; the browser shows no pop-up.
 
 - The first start makes up a password that has to be changed at the first login. See [First login](First-login).
-- Only a hash of the password is kept (scrypt). The username and the password are changed under **Security**.
+- Only a hash of the password is kept (scrypt). The username and the password are changed under **Security**,
+  and only with your **Current Password**: saving that page for something else never changes the login, also not
+  when a password manager filled in its fields.
 - A login lasts 30 days, in a cookie that scripts cannot read and that other sites cannot send.
 - **After 5 wrong logins** from one address it has to wait: 30 seconds, and twice as long after every next wrong one,
   up to 15 minutes.
@@ -38,7 +40,8 @@ Authenticator, Aegis, 1Password, Bitwarden and the like).
 - **Switch Off** takes a code too.
 - The time of your phone and of the server have to be right: codes are made from the time.
 
-Lost your phone? Stop the container, remove the line `TOTP_SECRET` from `/data/settings.json` and start it again.
+Lost your phone? See [First login](First-login#lost-the-phone-of-your-two-step-login): an empty file named
+`reset-password` in the data folder switches it off at the next start.
 
 ## HTTPS
 

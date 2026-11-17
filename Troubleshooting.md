@@ -21,6 +21,7 @@ Read its log: **Containers > nswhunter > Logs** in Portainer, or `docker logs ns
 | `/data cannot be written by user 1000:1000` | Make that user the owner of the folder on your server: `chown -R 1000:1000 <folder>`. Or change the `user:` line to the owner of the folder |
 | `Warning: /backup cannot be written` | The same for the backup folder. The container runs, but makes no backups |
 | `PUID and PGID must be numbers` | Fill in numbers, not names |
+| `settings.json is damaged and cannot be read` | The file is left as it is, so nothing is lost. Repair it, or put `settings.json` from a backup in its place (a backup is a zip with that file in it). To start with empty settings, rename the file |
 | Nothing, and the image cannot be pulled | The package of the image is private: give your server a login for `ghcr.io`. See [Installation](Installation#the-image) |
 
 ## I cannot open the panel
@@ -37,9 +38,9 @@ Read its log: **Containers > nswhunter > Logs** in Portainer, or `docker logs ns
 |---|---|
 | "Too many wrong logins" | Wait as long as it says: up to 15 minutes |
 | The made-up password does not work | It only works until you chose your own. It is in the log of the container at every start until then |
-| I forgot my password | Stop the container, remove `PANEL_PASSWORD` from `/data/settings.json`, start it: a new one is in the log |
+| My password is refused, or I forgot it | Put an empty file named `reset-password` in the data folder and restart the container: a new password is in the log, with your username. See [First login](First-login#forgot-your-password) |
 | The code of my app is refused | Check the time of your phone and of the server. Codes are made from the time |
-| I lost my phone | Stop the container, remove `TOTP_SECRET` from `/data/settings.json`, start it |
+| I lost my phone | The same file: it also switches two-step login off |
 
 ## A service does not answer
 
