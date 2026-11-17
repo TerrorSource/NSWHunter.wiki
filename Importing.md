@@ -31,7 +31,7 @@ NSWHunter has to see the folder your download client downloads to, and the folde
       - /path/to/nswhunter/data:/data
       - /path/to/nswhunter/backup:/backup
       - /path/to/downloads:/downloads
-      - /path/to/games/switch:/media/games/switch
+      - /path/to/games/switch:/games/switch
 ```
 
 The simplest is to use, on the right of the colon, **the same paths your download client and
@@ -45,7 +45,7 @@ The user of the container (the `user:` line) has to be able to write in both fol
 
 | Field | What |
 |---|---|
-| **Path** | The folder of your library in this container, like `/media/games/switch` |
+| **Path** | The folder of your library in this container, like `/games/switch` |
 | **Path in Switch-library-manager-web** | Only if that container has the same folder under another path, like `/mnt/roms`. Empty if it is the same |
 
 The table shows the free space of every root folder. Removing one only makes NSWHunter forget it: the folder stays.
