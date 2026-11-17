@@ -138,10 +138,14 @@ The download client of Prowlarr does not say where its downloads are, so what we
 The Queue then says **Downloaded, import failed**, with the reason under the release and a button to try again. It
 is also tried again by itself every few minutes, and you get a notification (On Download Failure) once.
 
+After you put something right yourself, like unpacking an archive by hand, **System > Tasks > Rescan Download
+Folder** tries every finished download again at once. **System > Events** then says how many were put in your
+library, and why the others were not.
+
 | The Queue says | What to do |
 |---|---|
 | ... is not there in this container | The download folder is not a volume of the container, or under another path than the download client names. Add the volume, or fill in Remote Path and Local Path |
-| There are no Switch files in ... | The message says what the folder holds. Parts of an archive (`.rar`, `.r00`): the download is still packed, so let your download client unpack, or unpack it by hand and try again. An empty folder: its files were moved already |
+| There are no Switch files in ... | The message says what the folder holds. Parts of an archive (`.rar`, `.r00`): the download is still packed, so let your download client unpack, or unpack it by hand and run the task Rescan Download Folder. An empty folder: its files were moved already |
 | ... no longer has this download in its list | The download was taken out of the history of the download client, and no folder named after the release was found where its other downloads are. Move the files by hand, and remove the download from the Queue |
 | ... is not in a root folder | Only without a Folder Name Template: the files of this game are in a folder that no root folder covers. Add that folder as a root folder, or fill in its Path in Switch-library-manager-web |
 | ... is there already, with another size | A file with that name is in the folder of the game. Nothing is overwritten: look which of the two you want |
