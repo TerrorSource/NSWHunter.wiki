@@ -14,10 +14,12 @@ does in Sonarr and Radarr. It is off until you switch it on, and without it NSWH
 
 1. NSWHunter sends a release to your download client, as always.
 2. When the download is finished, the download client says where it is.
-3. NSWHunter takes the Switch files in it (NSP, NSZ, XCI, XCZ) and puts them in the folder of their game.
+3. NSWHunter takes the Switch files in it (NSP, NSZ, XCI, XCZ) and puts them in the folder of their game, which is
+   named by the **Folder Name Template**.
 4. It asks switch-library-manager-web to scan. Once the library has the update or DLC, the game leaves Wanted.
 
-Nothing is ever overwritten, and nothing is written outside a root folder. Files keep the names they came with.
+Nothing is ever overwritten, and nothing is written outside a root folder. Files keep the names they came with:
+switch-library-manager-web renames them, if you let it.
 
 ## Setting it up
 
@@ -46,13 +48,20 @@ The user of the container (the `user:` line) has to be able to write in both fol
 | Field | What |
 |---|---|
 | **Path** | The folder of your library in this container, like `/games/switch` |
-| **Path in Switch-library-manager-web** | Only if that container has the same folder under another path, like `/mnt/roms`. Empty if it is the same |
+| **Path in Switch-library-manager-web** | Only without a Folder Name Template, and only if that container has the same folder under another path. Empty otherwise |
 
 The table shows the free space of every root folder. Removing one only makes NSWHunter forget it: the folder stays.
 
-### 3. Switch it on
+### 3. Check the template and switch it on
 
-**Settings > Media Management > Importing > Import Completed Downloads**, and **Save Changes**.
+Under **Settings > Media Management > Importing**:
+
+| Setting | What |
+|---|---|
+| **Import Completed Downloads** | On |
+| **Folder Name Template** | The folder of a game in the root folder. Use the folder name template of **Organize** in switch-library-manager-web. The default is `{TITLE_NAME} [{TITLE_ID}]` |
+
+Then **Save Changes**.
 
 **Remove Completed** is optional: after a usenet download was put in your library, it is taken out of the download
 client too, with what is left of its files.
@@ -61,19 +70,42 @@ Try it with one download first, and look where the file ended up.
 
 ## Which folder
 
-NSWHunter reads from your library where the files of a game are, and follows what is there:
+The **Folder Name Template** names the folder of a game in the root folder.
+
+| Placeholder | Value |
+|---|---|
+| `{TITLE_NAME}` | The name of the game |
+| `{TITLE_ID}` | The title ID of the game |
+
+With the default, `{TITLE_NAME} [{TITLE_ID}]`, the update and the DLC of *Some Game* go in:
+
+```
+/games/switch/Some Game [0100ABCD0000A000]/
+```
+
+- **A folder that already has the title ID in its name is the folder of the game**, whatever name is around it. So if
+  your library wrote the name a little differently, no second folder is made.
+- A new folder is only made when the root folder has none for the game. Its name is cleaned the way
+  switch-library-manager-web cleans it: without the characters a disk refuses (`/ \ ? % * : ; = | " < >`), and with
+  the spaces one by one.
+- The template needs `{TITLE_NAME}` or `{TITLE_ID}`, and is the name of one folder, without a slash.
+- The game itself, from a bundle, goes nowhere: your library has it already. It stays in the download.
+
+What a file is, is read from the title ID in its name. A file without one is taken for what the download was sent
+for.
+
+### Without a template
+
+With the template emptied, NSWHunter follows where the library says the files of a game are:
 
 | What was downloaded | Where it goes |
 |---|---|
 | An update | Next to the newest update the game has. If it has none: next to the game itself |
 | A DLC | Next to the DLC the game has. If it has none: next to the game itself |
-| The game itself, from a bundle | Nowhere: your library has it already. It stays in the download |
 
-So a library with a folder per game and `Updates` and `DLC` folders in it keeps that shape, and so does one where
-everything of a game is in one folder.
-
-What a file is, is read from the title ID in its name. A file without one is taken for what the download was sent
-for.
+That keeps a library with `Updates` and `DLC` folders inside the folder of a game in that shape. It needs the
+**Path in Switch-library-manager-web** of the root folder if the two containers have the library under different
+paths.
 
 ## Paths that differ per container
 
@@ -81,7 +113,7 @@ Two programs can have the same folder under different paths. NSWHunter then has 
 
 | What differs | Where to say it |
 |---|---|
-| Switch-library-manager-web has the library under another path than this container | **Path in Switch-library-manager-web** of the root folder |
+| Switch-library-manager-web has the library under another path than this container | Nothing, with a Folder Name Template. Without one: **Path in Switch-library-manager-web** of the root folder |
 | The download client has its downloads under another path than this container | **Remote Path** (as the download client names the folder) and **Local Path** (the same folder in this container) of the download client, under Settings > Download Clients |
 
 ## Usenet and torrents
@@ -102,7 +134,7 @@ is also tried again by itself every few minutes, and you get a notification (On 
 |---|---|
 | ... is not there in this container | The download folder is not a volume of the container, or under another path than the download client names. Add the volume, or fill in Remote Path and Local Path |
 | There are no Switch files in ... | The download is still packed. Switch unpacking on in your download client |
-| ... is not in a root folder | The files of this game are in a folder that no root folder covers. Add that folder as a root folder, or fill in its Path in Switch-library-manager-web |
+| ... is not in a root folder | Only without a Folder Name Template: the files of this game are in a folder that no root folder covers. Add that folder as a root folder, or fill in its Path in Switch-library-manager-web |
 | ... is there already, with another size | A file with that name is in the folder of the game. Nothing is overwritten: look which of the two you want |
 | NSWHunter may not write ... | The user of the container has to own the library and the download folder, or be in their group |
 | There is no root folder yet | Add one under Settings > Media Management |
