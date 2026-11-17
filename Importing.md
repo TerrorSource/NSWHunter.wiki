@@ -39,7 +39,11 @@ NSWHunter has to see the folder your download client downloads to, and the folde
 The simplest is to use, on the right of the colon, **the same paths your download client and
 switch-library-manager-web use** for those folders in their own containers. Then nothing has to be translated.
 
-The user of the container (the `user:` line) has to be able to write in both folders.
+The user of the container (the `user:` line, or `PUID` and `PGID`) has to be able to write in both folders.
+
+If your other containers have everything under `/data` (`/data/media/...`, `/data/usenet/...`), you can use those
+paths here too: a library or a download folder may be a volume inside `/data`, next to NSWHunter's own files. Only
+`/data` itself and NSWHunter's own folders in it (`logs`, `covers`, `certs`, `backups`) cannot be a root folder.
 
 ### 2. Add a root folder
 
