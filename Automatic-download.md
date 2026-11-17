@@ -1,0 +1,33 @@
+By default NSWHunter sends nothing by itself: every release awaits your choice. On **Settings > Media Management** you
+choose from which score the best release of a game is sent automatically.
+
+![Settings > Media Management](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/media-management.png)
+
+| Automatic Download | What is sent by itself |
+|---|---|
+| **Off** (default) | Nothing: you choose |
+| **Score 10 only** | The title ID and the version number match |
+| **From score 9** | Also: the name and the version are certain |
+| **From score 8** or **7** | Also: the version is derived from dates or numbering |
+| **From score 6** or **5** | Also doubtful cases |
+
+The [score](How-a-release-is-judged#the-score) is the chance from 1 to 10 that a download is the right one.
+
+## What it does and does not do
+
+- Per game the **best** release is sent, once. If it fails, the next one gets its turn (see [After sending](After-sending)).
+- **Bundles** (base game with update) are never sent by themselves, unless you set `AUTO_BUNDLES=true`.
+- Per round at most 10 releases are sent (`MAX_GRABS_PER_RUN`), so a mistake stays small.
+- A release that goes out by itself in the next round is marked **automatic** in Interactive Search.
+- What you **ignore** is never sent.
+
+Both variables are in [Environment variables](Environment-variables).
+
+## Advice
+
+Start with **Off** and watch for a few days whether the scores match how updates are named on your indexers. **From
+score 9** is careful. **From score 7** also takes releases whose version is derived, which is right most of the time
+and wrong now and then.
+
+Switch on the notification **On Grab** to hear what was sent by itself; see
+[Notifications](Notifications-and-Telegram).

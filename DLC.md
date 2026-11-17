@@ -1,0 +1,32 @@
+By default NSWHunter only looks for updates. With **Missing DLC** on **Settings > Media Management** the DLC your
+library misses is searched as well.
+
+![A game that misses an update and a DLC](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/game.png)
+
+## Where it shows
+
+- A game that misses DLC is on **Wanted**, also when its update is complete. The **Missing** column says how many.
+- The page of a game and **Interactive Search** list every missing DLC on its own, with its own releases.
+- **Filter > DLC Missing** on Wanted shows only those games.
+- On **Games** the label **DLC Missing** is grey while DLC is not searched, and orange once it is.
+
+## How a DLC release is judged
+
+| What is in the title | Score |
+|---|---|
+| The title ID of the DLC | 10 |
+| The name of the DLC | Usually 8 |
+| No DLC by name ("DLC Unlocker", "DLC Pack", "All DLC") | Low, around 5: nothing says which DLC are in it |
+
+If a game has several DLC with almost the same name ("In-Game Commentary - Dutch", "... - Spanish"), a release
+belongs to the DLC it names best and is ruled out for the others.
+
+## DLC packs
+
+A release that names no DLC is listed once per game, under **DLC pack (for all missing DLC of this game)**. A pack is
+not offered while every missing DLC of the game is already on its way: it would bring the same.
+
+## Ignoring
+
+**Ignore** on a DLC, in Interactive Search or on the page of the game, takes that one DLC out of the search. The rest
+of the game goes on.
