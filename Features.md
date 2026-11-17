@@ -40,6 +40,7 @@ Everything NSWHunter does, by subject. Each title links to the page that goes de
 - **Wanted** with bulk actions: search, download or ignore the games you tick.
 - **Interactive Search** per game, with a search term of your own and **Download All** for everything it misses.
 - Every list sorts by a click on the head of a column.
+- A **File Browser** to choose a folder of the container by clicking, instead of typing its path.
 - **Queue**, **History** and **Blocklist**, with a details window per row.
 - **System**: health, tasks, backups, what changed per version, events and log files.
 - Light and dark, your own date and time format, and it works on a phone.

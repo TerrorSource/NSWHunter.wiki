@@ -43,12 +43,16 @@ The user of the container (the `user:` line) has to be able to write in both fol
 
 ### 2. Add a root folder
 
-**Settings > Media Management > Root Folders > Add Root Folder**: the folder of your library in the container.
+**Settings > Media Management > Root Folders > Add Root Folder** opens the **File Browser**: click through the
+folders of the container to the folder of your library, like `/games/switch`, and **Ok** adds it.
 
-| Field | What |
-|---|---|
-| **Path** | The folder of your library in this container, like `/games/switch` |
-| **Path in Switch-library-manager-web** | Only without a Folder Name Template, and only if that container has the same folder under another path. Empty otherwise |
+![The File Browser](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/file-browser.png)
+
+In the File Browser a click on a folder opens it, `..` goes to the folder above, and typing in the box narrows the
+list to what starts like it.
+
+Only without a Folder Name Template there is a second thing to fill in: the **Path in Switch-library-manager-web**,
+if that container has the same folder under another path.
 
 The table shows the free space of every root folder. Removing one only makes NSWHunter forget it: the folder stays.
 
@@ -114,7 +118,7 @@ Two programs can have the same folder under different paths. NSWHunter then has 
 | What differs | Where to say it |
 |---|---|
 | Switch-library-manager-web has the library under another path than this container | Nothing, with a Folder Name Template. Without one: **Path in Switch-library-manager-web** of the root folder |
-| The download client has its downloads under another path than this container | **Remote Path** (as the download client names the folder) and **Local Path** (the same folder in this container) of the download client, under Settings > Download Clients |
+| The download client has its downloads under another path than this container | **Remote Path** (as the download client names the folder) and **Local Path** (the same folder in this container, which the File Browser can fill in) of the download client, under Settings > Download Clients |
 
 ## Usenet and torrents
 

@@ -123,7 +123,8 @@ whether its service answers.
 
 ![Settings > Media Management](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/media-management.png)
 
-The pages with single settings have **Save Changes** in the toolbar.
+The pages with single settings have **Save Changes** in the toolbar. A field that takes a folder or a file of the
+container has a button that opens the **File Browser**, to click through the folders instead of typing the path.
 
 ## System: Status
 
