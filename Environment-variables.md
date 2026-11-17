@@ -53,7 +53,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `SSL_CERT_PATH`, `SSL_KEY_PATH` | empty | General: the certificate and its key |
 | `LOG_LEVEL` | `info` | General: `info`, `debug` or `trace` |
 | `LOG_KEEP_DAYS` | `14` | General: `7`, `14`, `30` or `90` |
-| `BACKUP_FOLDER` | `/backup` | General: the folder of the backups. `/backup` is the volume of that name; without one they are kept in `/config/backups` |
+| `BACKUP_FOLDER` | `/config/backups` | General: the folder of the backups |
 | `BACKUP_PASSWORD` | empty | General: the password that encrypts the backups |
 | `BACKUP_INTERVAL_DAYS` | `7` | General |
 | `BACKUP_RETENTION_DAYS` | `28` | General |

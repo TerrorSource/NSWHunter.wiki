@@ -69,7 +69,7 @@ is what the browser says; the connection is encrypted all the same. See [Securit
 | `logs/` | A log file per day |
 | `covers/` | The small pictures of the games |
 | `certs/` | The certificate NSWHunter made itself, if you use it |
-| `backups/` | The backups, unless `/backup` is a volume of the container |
+| `backups/` | The backups, unless you chose another folder |
 
 ## How do I start over?
 
