@@ -74,6 +74,11 @@ Then **Save Changes**.
 **Remove Completed** is optional: after a usenet download was put in your library, it is taken out of the download
 client too, with what is left of its files.
 
+**Delete Empty Folders in Download Folder** is optional too: after the files of a download were moved to your
+library, the folder it came from is removed if nothing is left in it, with the empty folders inside it. A folder that
+still holds a file, like an `.nfo`, stays as it is. The folder all your downloads are in is never removed, and neither
+is the folder of a torrent, whose files stay there to go on seeding.
+
 Try it with one download first, and look where the file ended up.
 
 ## Which folder

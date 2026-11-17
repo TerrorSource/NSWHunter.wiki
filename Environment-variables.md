@@ -45,6 +45,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `IMPORT_COMPLETED` | `false` | Media Management: Import Completed Downloads. The root folders are set in the panel only |
 | `FOLDER_TEMPLATE` | `{TITLE_NAME} [{TITLE_ID}]` | Media Management: Folder Name Template |
 | `REMOVE_COMPLETED` | `false` | Media Management: Remove Completed |
+| `DELETE_EMPTY_FOLDERS` | `false` | Media Management: Delete Empty Folders in Download Folder |
 | `PANEL_USER` | `admin` | General: the username |
 | `PANEL_PASSWORD` | empty | General: the password, at least 8 characters. Empty: the first start makes one up |
 | `PANEL_HOSTS` | empty | General: extra host names, separated by commas |
