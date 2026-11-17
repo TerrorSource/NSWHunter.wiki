@@ -41,6 +41,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `INCLUDE_DLC` | `false` | Media Management: Missing DLC |
 | `SEARCH_INTERVAL_HOURS` | `24` | Media Management: `6`, `12`, `24` or `48` |
 | `GRAB_WAIT_MINUTES` | `60` | Media Management: `30`, `60`, `120`, `360` or `1440` |
+| `HIDE_FAILED_DOWNLOADS` | `true` | Media Management: Hide Failed Downloads |
 | `PANEL_USER` | `admin` | General: the username |
 | `PANEL_PASSWORD` | empty | General: the password, at least 8 characters. Empty: the first start makes one up |
 | `PANEL_HOSTS` | empty | General: extra host names, separated by commas |

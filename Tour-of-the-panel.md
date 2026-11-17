@@ -20,6 +20,9 @@ The numbers in the menu are what waits: downloads in the queue, games awaiting y
 work. The foot of the menu says what NSWHunter is doing and when the next round starts. The person on the top right
 is your account, with **Log out**.
 
+Every list sorts by the heads of its columns: a click on a head sorts on that column, a second click turns the order
+around, and an arrow shows which. The choice is kept per list, in your browser.
+
 ## Games
 
 ![Games, as a table](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/games.png)
@@ -49,6 +52,9 @@ The name of a game, anywhere in the panel, opens its page: its picture, the upda
 and its size. **Missing** lists the update and every DLC it misses, with the status and the best release of each.
 **History** lists what was sent, arrived and failed for this game. The toolbar has **Search Game**,
 **Interactive Search** and **Ignore**.
+
+The three buttons at the end of a row of **Missing** are for that one update or DLC: **Download** its best release,
+open **Interactive Search** at it, and **Ignore** it.
 
 ## Activity: Queue
 
@@ -99,6 +105,8 @@ Everything that was found for one game, per missing update or DLC: the score, th
 when it was posted, each with **Download** and **Reject**. Under the name of a release is what NSWHunter made of it
 and why. The line behind **Update** is the [version ladder](How-a-release-is-judged#the-version-ladder) of the game.
 
+- **Download All** on top sends the best release of every update and DLC of the game that awaits your choice, and
+  says how many that is. A DLC pack is left out: it would bring what the DLC themselves bring.
 - **Ruled out** opens the releases that do not take part, with the reason; one can be downloaded anyway.
 - The **search term** at the bottom searches with words of your own, for releases that are not named after the game.
 

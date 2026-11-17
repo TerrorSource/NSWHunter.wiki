@@ -26,6 +26,7 @@ Everything NSWHunter does, by subject. Each title links to the page that goes de
   release to its own download client.
 - [Automatic download](Automatic-download) from a score you choose, or everything by hand.
 - Follows every download: progress in the Queue, and the next release when one fails. See [After sending](After-sending).
+- Keeps failed downloads out of the lists, and does not offer the same usenet release again from another indexer.
 - Asks switch-library-manager-web to scan when a download is done, so the update shows up sooner.
 - Removes a download from the queue, and if you want from the download client and onto the blocklist.
 
@@ -35,7 +36,8 @@ Everything NSWHunter does, by subject. Each title links to the page that goes de
   [Tour of the panel](Tour-of-the-panel).
 - **Games** as a table or as posters, with a page per game.
 - **Wanted** with bulk actions: search, download or ignore the games you tick.
-- **Interactive Search** per game, with a search term of your own.
+- **Interactive Search** per game, with a search term of your own and **Download All** for everything it misses.
+- Every list sorts by a click on the head of a column.
 - **Queue**, **History** and **Blocklist**, with a details window per row.
 - **System**: health, tasks, backups, what changed per version, events and log files.
 - Light and dark, your own date and time format, and it works on a phone.

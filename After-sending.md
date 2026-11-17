@@ -4,6 +4,7 @@ What happens to a release once it was handed to a download client, until your li
 - [The waiting time](#the-waiting-time)
 - [Removing from the queue](#removing-from-the-queue)
 - [When a download fails](#when-a-download-fails)
+- [Hide Failed Downloads](#hide-failed-downloads)
 
 ![Activity > Queue](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/queue.png)
 
@@ -58,3 +59,18 @@ A failed download is on **Activity > Blocklist** with the reason, and in the His
 - the **i** shows the details.
 
 You get a notification if the trigger **On Download Failure** is on.
+
+## Hide Failed Downloads
+
+**Hide Failed Downloads** on **Settings > Media Management** is on by default. With it on:
+
+- failed downloads stay out of the lists: there is no "failed" label on Wanted and on the page of a game, and they are
+  not listed in Interactive Search;
+- the same usenet release is not offered again when another indexer has it too, or when it is posted again under the
+  same name. It is the same post, and would fail the same way. A torrent with that name is still offered.
+
+Failed downloads stay on **Activity > Blocklist** and in the History. Taking one off the Blocklist lets the release
+be offered again.
+
+With it off, a row says how many downloads failed, Interactive Search lists them with **Try again**, and the same
+release from another indexer gets its turn.
