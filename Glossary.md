@@ -28,7 +28,7 @@ The words the panel and this wiki use, in plain words.
 | **Awaiting Choice** | There is a candidate that was never sent, and nothing is in the queue |
 | **Not Recognised** | A download that was put in the folder of its game, while the library still misses what it was sent for. It left the Queue and counts as tried. See [Importing](Importing#when-the-library-still-misses-it) |
 | **Manual Import** | Pointing at a folder or a file yourself, to have its Switch files moved to the folder of a game. See [Importing](Importing#manual-import) |
-| **Already Tried** | Every candidate was sent before, and it is still not in your library. It awaits a choice again when a release is found that was never sent. Interactive Search can send one once more |
+| **Already Tried** | Every candidate was sent before, and it is still not in your library. It awaits a choice again when a release is found that was never sent. Interactive Search can send one once more, or forget that one was sent: the button next to the label "sent" |
 | **Ignored** | An update or DLC you do not want. It is not searched or sent |
 
 ## Searching and sending

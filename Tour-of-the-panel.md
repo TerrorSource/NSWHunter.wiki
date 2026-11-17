@@ -61,7 +61,8 @@ open **Interactive Search** at it, and **Ignore** it.
 ![The Queue](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/queue.png)
 
 What was sent to a download client and is not in your library yet: the release, its protocol, the client, the
-indexer and how far the download is. The cross at the end of a row, or **Remove Selected**, takes it out of the queue
+indexer, its size, how far the download is and how long it still takes. The time left is what the download client
+says at the speed of that moment; a download that is paused or waits its turn has none. The cross at the end of a row, or **Remove Selected**, takes it out of the queue
 and asks what else to do:
 
 ![Removing from the queue](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/queue-remove.png)
@@ -95,7 +96,7 @@ to decide on.
 | **Search Selected**, **Download Selected**, **Ignore Selected** | Do it for the games you ticked |
 | **Download All** | Sends the best release of every game that scores 9 or 10; bundles are left for a click of their own |
 | **Sort** | By score, name, newest release, number of releases, updates behind, missing DLC or last search |
-| **Filter** | All, Update Missing, DLC Missing, Awaiting Choice, In Queue, Ignored |
+| **Filter** | All, Update Missing, DLC Missing, Awaiting Choice, Already Tried, In Queue, Ignored |
 
 ## Interactive Search
 
@@ -131,7 +132,10 @@ container has a button that opens the **File Browser**, to click through the fol
 ![System > Status](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/status.png)
 
 **Health** says what does not work. **Services** lists the library, the list of updates, every indexer, download
-client and connection, with what each last answered. **About** has the version, the uptime and the main settings.
+client and connection, with what each last answered. **Disk Space** has the free and the total space of the disks
+your config folder, your root folders and your finished downloads are on; folders on one disk share a row. With less
+than 5 GB free where the library or the downloads are, Health warns. **About** has the version, the uptime and the
+main settings.
 **Test All** asks every service now.
 
 ## System: Tasks
