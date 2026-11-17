@@ -12,7 +12,7 @@ ignored. NSWHunter makes one by itself every week.
 
 | Setting (Settings > General > Backups) | Default | What |
 |---|---|---|
-| **Folder** | `/backup` | Where the backups are kept. Make it a volume of the container, or they are gone with the container |
+| **Folder** | `/backup` | Where the backups are kept. `/backup` is the volume of that name; if the container has none, they are kept in the folder `backups` of the config folder. A relative path is under the config folder |
 | **Backup Password** | none | With a password the backups are encrypted |
 | **Interval** | 7 days | Between two automatic backups |
 | **Retention** | 28 days | Automatic backups older than this are removed |

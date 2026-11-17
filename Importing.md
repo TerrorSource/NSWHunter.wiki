@@ -23,32 +23,32 @@ switch-library-manager-web renames them, if you let it.
 
 ## Setting it up
 
-### 1. Give the container the two folders
+### 1. Give the container the folder of your media
 
-NSWHunter has to see the folder your download client downloads to, and the folder of your library. Add both under
-`volumes` in your compose file, next to the two that are there:
+NSWHunter has to see the folder your download client downloads to, and the folder of your library. If both are in
+one folder on your server, as the guides for Sonarr and Radarr advise, that is one line under `volumes`, with the
+same path your other containers use:
 
 ```yaml
     volumes:
-      - /path/to/nswhunter/data:/data
-      - /path/to/nswhunter/backup:/backup
-      - /path/to/downloads:/downloads
-      - /path/to/games/switch:/games/switch
+      - /path/to/nswhunter/config:/config
+      - /path/to/data:/data
 ```
 
-The simplest is to use, on the right of the colon, **the same paths your download client and
-switch-library-manager-web use** for those folders in their own containers. Then nothing has to be translated.
+With the same path as in your download client, nothing has to be translated: the download client says
+`/data/usenet/...`, and that is where the files are here too. Your library is then something like
+`/data/media/games/switch`.
 
-The user of the container (the `user:` line, or `PUID` and `PGID`) has to be able to write in both folders.
+If the two are in different folders, give each its own line. Any path on the right of the colon will do, as long as
+it is not `/config`.
 
-If your other containers have everything under `/data` (`/data/media/...`, `/data/usenet/...`), you can use those
-paths here too: a library or a download folder may be a volume inside `/data`, next to NSWHunter's own files. Only
-`/data` itself and NSWHunter's own folders in it (`logs`, `covers`, `certs`, `backups`) cannot be a root folder.
+The user of the container (the `user:` line, or `PUID` and `PGID`) has to be able to write in these folders.
+NSWHunter never changes their owner.
 
 ### 2. Add a root folder
 
 **Settings > Media Management > Root Folders > Add Root Folder** opens the **File Browser**: click through the
-folders of the container to the folder of your library, like `/games/switch`, and **Ok** adds it.
+folders of the container to the folder of your library, like `/data/media/games/switch`, and **Ok** adds it.
 
 ![The File Browser](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/file-browser.png)
 
@@ -88,7 +88,7 @@ The **Folder Name Template** names the folder of a game in the root folder.
 With the default, `{TITLE_NAME} [{TITLE_ID}]`, the update and the DLC of *Some Game* go in:
 
 ```
-/games/switch/Some Game [0100ABCD0000A000]/
+/data/media/games/switch/Some Game [0100ABCD0000A000]/
 ```
 
 - **A folder that already has the title ID in its name is the folder of the game**, whatever name is around it. So if

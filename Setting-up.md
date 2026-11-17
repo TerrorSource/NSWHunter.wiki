@@ -81,4 +81,4 @@ The pages with single settings have **Save Changes** in the toolbar; it lights u
 | **Debug** | Also every search and every talk with a service |
 | **Trace** | Also every release that was judged, with the verdict |
 
-Debug and trace go to the output of the container and to the log files, not to the Events page. There is one log file per day in `/data/logs`, named like `nswhunter_2026-03-25.txt`; **Log Retention** says how many days of them are kept (7, 14, 30 or 90).
+Debug and trace go to the output of the container and to the log files, not to the Events page. There is one log file per day in the folder `logs` of the config folder, named like `nswhunter_2026-03-25.txt`; **Log Retention** says how many days of them are kept (7, 14, 30 or 90).

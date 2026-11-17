@@ -61,7 +61,7 @@ is what the browser says; the connection is encrypted all the same. See [Securit
 
 ## Where is everything kept?
 
-| File in `/data` | What |
+| In `/config` | What |
 |---|---|
 | `settings.json` | The settings, with their keys and passwords |
 | `state.json` | What was found, sent, rejected and ignored, and the history |
@@ -69,10 +69,11 @@ is what the browser says; the connection is encrypted all the same. See [Securit
 | `logs/` | A log file per day |
 | `covers/` | The small pictures of the games |
 | `certs/` | The certificate NSWHunter made itself, if you use it |
+| `backups/` | The backups, unless `/backup` is a volume of the container |
 
 ## How do I start over?
 
-Stop the container, delete `/data/state.json` and start it again. The settings stay; everything that was found and
+Stop the container, delete `state.json` in the config folder and start it again. The settings stay; everything that was found and
 decided is forgotten.
 
 ## I forgot my password, or lost my phone

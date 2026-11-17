@@ -29,11 +29,11 @@ After the first login the panel opens on **Settings > Connect** and says in a ye
 
 ## Forgot your password
 
-Put an empty file named `reset-password` in the data folder (the folder on your server that is `/data` in the
+Put an empty file named `reset-password` in the config folder (the folder on your server that is `/config` in the
 container) and restart the container:
 
 ```bash
-touch /path/to/nswhunter/data/reset-password
+touch /path/to/nswhunter/config/reset-password
 ```
 
 NSWHunter then makes up a new password and writes it to the log, as at the first start, **with your username**.
@@ -47,5 +47,5 @@ The same file does this too: it also switches two-step login off. Set it up agai
 
 ## Not sure what your username is
 
-The log of the container says it when a password is made up, and it is in `settings.json` in the data folder, as
+The log of the container says it when a password is made up, and it is in `settings.json` in the config folder, as
 `PANEL_USER`.

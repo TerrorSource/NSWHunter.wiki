@@ -9,7 +9,7 @@ docker compose pull
 docker compose up -d
 ```
 
-- The settings and the state are in `/data` and stay.
+- The settings and the state are in `/config` and stay.
 - Logins stay too: nobody has to log in again after an update.
 - **System > Updates** in the panel shows which version runs and what changed in every version. It does not look for
   newer versions: the [releases](https://github.com/TerrorSource/NSWHunter/releases) page has them.

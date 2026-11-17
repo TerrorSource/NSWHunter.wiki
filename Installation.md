@@ -6,28 +6,37 @@ Take [docker-compose.yml](https://github.com/TerrorSource/NSWHunter/blob/main/do
 
 | Line | What to fill in |
 |---|---|
-| The two `/path/to/...` folders under `volumes` | Folders on your server: one for `/data` (the settings and the state) and one for `/backup` (the backups of both) |
+| The `/path/to/...` folder under `volumes` | A folder on your server for `/config`: the settings, the state and the backups of both |
 | `user: "1000:1000"` | The user and group the container runs as |
 | `TZ=Etc/UTC` | Your time zone, like `Europe/Amsterdam`. The log and the panel use it |
 
-Both folders have to belong to the user of the `user:` line. Make them first:
+The folder has to belong to the user of the `user:` line. Make it first:
 
 ```bash
-mkdir -p /path/to/nswhunter/data /path/to/nswhunter/backup
+mkdir -p /path/to/nswhunter/config
 ```
 
 ```bash
-chown -R 1000:1000 /path/to/nswhunter
+chown -R 1000:1000 /path/to/nswhunter/config
 ```
 
-If `/data` cannot be written, the container says so in its log and stops. If `/backup` cannot, it warns and runs without making backups.
+If `/config` cannot be written, or nothing is mounted there, the container says so in its log and stops.
+
+`/config` is where NSWHunter keeps its own files, as Sonarr and Radarr do. `/data` is left free for the folder of
+your media: see [Importing](Importing).
+
+### Coming from a version before 3.11
+
+Before version 3.11 the settings were in `/data`. That keeps working: if they are found there, they are used from
+there, and the log says so. To move, change the volume in your compose file so the same folder is mounted at
+`/config` instead of `/data`. Nothing has to be copied.
 
 The panel is on port 3033: `http://<address of your server>:3033`. Go on with [First login](First-login).
 
 ## What the compose file does
 
 - **Never root.** With `user:` the container never has root rights, and `cap_drop: ALL` takes away every capability.
-- **Read-only.** The file system of the container cannot be written; only `/data`, `/backup` and a `/tmp` in memory can.
+- **Read-only.** The file system of the container cannot be written; only the folders you mount and a `/tmp` in memory can.
 - **`no-new-privileges`.** Nothing in the container can get more rights than it started with.
 
 ### Starting as root instead
@@ -47,7 +56,7 @@ If you would rather have the container make the folders its own, leave out the `
       - PGID=1000
 ```
 
-The container then starts as root, makes `PUID`:`PGID` the owner of `/data` and `/backup`, drops all root rights and runs NSWHunter as that user.
+The container then starts as root, makes `PUID`:`PGID` the owner of the config folder and of its own files in it, drops all root rights and runs NSWHunter as that user.
 
 ## More folders, for importing
 

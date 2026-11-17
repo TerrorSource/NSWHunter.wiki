@@ -41,7 +41,7 @@ Authenticator, Aegis, 1Password, Bitwarden and the like).
 - The time of your phone and of the server have to be right: codes are made from the time.
 
 Lost your phone? See [First login](First-login#lost-the-phone-of-your-two-step-login): an empty file named
-`reset-password` in the data folder switches it off at the next start.
+`reset-password` in the config folder switches it off at the next start.
 
 ## HTTPS
 
@@ -52,10 +52,10 @@ listens on a port of its own (3443 by default); HTTP keeps working.
 |---|---|
 | **Enable HTTPS** | On or off. It goes on and off without a restart |
 | **HTTPS Port** | The port in the container. The container has to publish it: add `- 3443:3443` under `ports` |
-| **Certificate Path** | A PEM file with your certificate, in a volume of the container, like `/data/certs/panel.pem` |
+| **Certificate Path** | A PEM file with your certificate, in a volume of the container, like `/config/certs/panel.pem` |
 | **Certificate Key Path** | The PEM file with its key. Empty if the key is in the same file |
 
-**Without a certificate of your own** NSWHunter makes one itself and keeps it in `/data/certs`. The connection is
+**Without a certificate of your own** NSWHunter makes one itself and keeps it in the folder `certs` of the config folder. The connection is
 encrypted all the same, but your browser warns once, because nobody vouches for that certificate. The host names of
 the panel are in it. It lasts more than two years, and a start of the container makes a new one when it has less than a
 month left.
@@ -84,7 +84,7 @@ last used. The cross logs one out; **Log Out All Other Sessions** logs out every
 
 - They never go back to the browser. An empty field in a form means: keep what is there.
 - A key or password is only sent to the address it was saved for. If you change an address, you fill in its key again.
-- They are in `/data/settings.json`, readable for the user of the container only, and in every backup. Give the
+- They are in `settings.json` in the config folder, readable for the user of the container only, and in every backup. Give the
   backups a password: see [Backups](Backups).
 - The page runs only its own script, loads nothing from elsewhere, and cannot be shown inside another page.
 
