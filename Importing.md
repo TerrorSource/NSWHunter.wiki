@@ -7,6 +7,8 @@ does in Sonarr and Radarr. It is off until you switch it on, and without it NSWH
 - [Paths that differ per container](#paths-that-differ-per-container)
 - [Usenet and torrents](#usenet-and-torrents)
 - [When it cannot be done](#when-it-cannot-be-done)
+- [Manual Import](#manual-import)
+- [When the library still misses it](#when-the-library-still-misses-it)
 
 ![Importing and Root Folders, under Settings > Media Management](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/root-folders.png)
 
@@ -77,7 +79,9 @@ client too, with what is left of its files.
 **Delete Empty Folders in Download Folder** is optional too: after the files of a download were moved to your
 library, the folder it came from is removed if nothing is left in it, with the empty folders inside it. A folder that
 still holds a file, like an `.nfo`, stays as it is. The folder all your downloads are in is never removed, and neither
-is the folder of a torrent, whose files stay there to go on seeding.
+is the folder of a torrent, whose files stay there to go on seeding. With this on, the task **Rescan Download Folder**
+also removes the empty folders that earlier downloads left: only a folder without a single file in it, and not one
+that changed in the last ten minutes.
 
 Try it with one download first, and look where the file ended up.
 
@@ -145,7 +149,8 @@ is also tried again by itself every few minutes, and you get a notification (On 
 
 After you put something right yourself, like unpacking an archive by hand, **System > Tasks > Rescan Download
 Folder** tries every finished download again at once. **System > Events** then says how many were put in your
-library, and why the others were not.
+library, and why the others were not. If the folder of a download is somewhere NSWHunter cannot find by itself,
+[Manual Import](#manual-import) lets you point at it: the folder button next to the button to try again.
 
 | The Queue says | What to do |
 |---|---|
@@ -156,3 +161,32 @@ library, and why the others were not.
 | ... is there already, with another size | A file with that name is in the folder of the game. Nothing is overwritten: look which of the two you want |
 | NSWHunter may not write ... | The user of the container has to own the library and the download folder, or be in their group |
 | There is no root folder yet | Add one under Settings > Media Management |
+
+## Manual Import
+
+![Manual Import](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/manual-import.png)
+
+For a download NSWHunter cannot find or did not send itself. **Manual Import** is in the toolbar of the page of a
+game, and in the Queue next to a download that could not be put in your library.
+
+1. Choose a folder or a single file in the File Browser.
+2. A window lists the Switch files that would be moved, and the folder of the game they go to.
+3. **Import** moves them, and switch-library-manager-web is asked to scan.
+
+- A file that has the title ID of another game in its name is left where it is, and so is the game itself.
+- Nothing is overwritten, and nothing is taken out of a root folder.
+- Done from the Queue, that download counts as put in your library from then on.
+- With **Delete Empty Folders in Download Folder** on, the folder you chose is removed if nothing is left in it.
+
+## When the library still misses it
+
+A download can be put in the folder of its game without bringing what the library misses: the wrong version in a
+release, or a DLC unlocker that the library does not count as the DLC. If the library scanned on request after the
+import and still misses it when the waiting time (**Wait for the Library**) is over, the download leaves the Queue.
+History then says **Not Recognised**, and you get a notification once.
+
+- The files stay where they were put, and the release is not put on the Blocklist.
+- The release counts as tried: it is not sent again by itself, and the next release gets its turn.
+- If switch-library-manager-web refuses to scan on request (an API key with only "Read only"), NSWHunter cannot know
+  whether the library has seen the files. The download then stays in the Queue as "Downloaded, not seen in your
+  library".

@@ -19,6 +19,7 @@ SABnzbd, qBittorrent, Transmission and uTorrent. A torrent that is seeding count
 | Failed | The release goes on the Blocklist as **Download Failed**, and the next one gets its turn at once |
 | Downloaded | If [importing](Importing) is on, the files are put in the folder of their game. switch-library-manager-web is asked to scan, and the library is read again |
 | Downloaded, but not in the library after the waiting time | You get a notification, and the Queue says "Downloaded, not seen in your library". No next release is sent: the folder of your download client apparently does not reach the library |
+| Put in the folder of its game by [importing](Importing), and still not in the library after the waiting time | It leaves the Queue as **Not Recognised** and you get a notification. The release counts as tried, and the next one gets its turn. See [Importing](Importing#when-the-library-still-misses-it) |
 | Does not know the release | After the waiting time it counts as not arrived: it goes on the Blocklist and the next one gets its turn |
 
 A client that does not answer is not concluded from: its downloads are left as they are.

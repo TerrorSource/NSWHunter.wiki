@@ -16,7 +16,8 @@ library misses is searched as well.
 |---|---|
 | The title ID of the DLC | 10 |
 | The name of the DLC | Usually 8 |
-| No DLC by name ("DLC Unlocker", "DLC Pack", "All DLC") | Low, around 5: nothing says which DLC are in it |
+| No DLC by name ("DLC Pack", "All DLC") | Low, around 5: nothing says which DLC are in it |
+| A "DLC Unlocker" | 3: a small file that opens DLC, which your library may not count as the DLC it misses |
 
 If a game has several DLC with almost the same name ("In-Game Commentary - Dutch", "... - Spanish"), a release
 belongs to the DLC it names best and is ruled out for the others.
@@ -25,6 +26,9 @@ belongs to the DLC it names best and is ruled out for the others.
 
 A release that names no DLC is listed once per game, under **DLC pack (for all missing DLC of this game)**. A pack is
 not offered while every missing DLC of the game is already on its way: it would bring the same.
+
+A **DLC unlocker** is listed there too, as a kind of its own. It is never sent by automatic download or by Download
+All: only with a click on that release.
 
 ## Ignoring
 

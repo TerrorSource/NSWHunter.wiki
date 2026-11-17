@@ -12,6 +12,7 @@ The words the panel and this wiki use, in plain words.
 | **Version ladder** | The link NSWHunter makes per game between visible versions and updates. See [How a release is judged](How-a-release-is-judged#the-version-ladder) |
 | **DLC** | Downloadable content: an addition to a game with a title ID of its own |
 | **DLC pack** | A release that holds DLC of a game without saying which |
+| **DLC unlocker** | A small file that opens DLC of a game. A library may go on missing the DLC itself, so it scores low and is only sent with a click |
 | **Bundle** | One release with the base game and an update, and sometimes DLC |
 
 ## Releases
@@ -25,6 +26,8 @@ The words the panel and this wiki use, in plain words.
 | **Rejected** | A release you turned down. It is on the Blocklist |
 | **Blocklist** | Releases that are not offered or sent again: rejected ones and failed downloads |
 | **Awaiting Choice** | There is a candidate that was never sent, and nothing is in the queue |
+| **Not Recognised** | A download that was put in the folder of its game, while the library still misses what it was sent for. It left the Queue and counts as tried. See [Importing](Importing#when-the-library-still-misses-it) |
+| **Manual Import** | Pointing at a folder or a file yourself, to have its Switch files moved to the folder of a game. See [Importing](Importing#manual-import) |
 | **Already Tried** | Every candidate was sent before, and it is still not in your library. It awaits a choice again when a release is found that was never sent. Interactive Search can send one once more |
 | **Ignored** | An update or DLC you do not want. It is not searched or sent |
 

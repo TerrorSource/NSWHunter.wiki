@@ -70,6 +70,6 @@ Three [environment variables](Environment-variables) spread the load further:
 | **Rss Sync** | Every round | The newest posts of every indexer |
 | **Search Missing** | Per game, every Automatic Search period | The searches by name |
 | **Refresh Monitored Downloads** | Every 2 minutes, while something is in the queue | Asks the download clients how the downloads are doing |
-| **Rescan Download Folder** | Every 2 minutes, while a finished download is not in your library yet | Asks the download clients once more and tries again to put every finished download in your library. Only with [importing](Importing) on |
+| **Rescan Download Folder** | Every 2 minutes, while a finished download is not in your library yet | Asks the download clients once more and tries again to put every finished download in your library. With Delete Empty Folders in Download Folder on, it also removes the empty folders earlier downloads left. Only with [importing](Importing) on |
 | **Refresh Version List** | Every day | Fetches the list of every update with its date |
 | **Backup** | Every 7 days | See [Backups](Backups) |
