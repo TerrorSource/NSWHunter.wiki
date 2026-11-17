@@ -24,7 +24,8 @@ The words the panel and this wiki use, in plain words.
 | **Ruled out** | A release of the game that does not take part, with the reason |
 | **Rejected** | A release you turned down. It is on the Blocklist |
 | **Blocklist** | Releases that are not offered or sent again: rejected ones and failed downloads |
-| **Awaiting Choice** | There is a candidate, and nothing was sent yet |
+| **Awaiting Choice** | There is a candidate that was never sent, and nothing is in the queue |
+| **Already Tried** | Every candidate was sent before, and it is still not in your library. It awaits a choice again when a release is found that was never sent. Interactive Search can send one once more |
 | **Ignored** | An update or DLC you do not want. It is not searched or sent |
 
 ## Searching and sending

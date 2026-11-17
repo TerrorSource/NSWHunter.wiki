@@ -50,7 +50,7 @@ NSWHunter is doing.
 
 - **Missing**: which update you have and which is the latest, and how many DLC are missing.
 - **Best Release** and **Score**: the best release that was found, and the chance from 1 to 10 that it is the right one.
-- **Status**: Awaiting Choice, In Queue, Nothing Found, Not Searched or Ignored.
+- **Status**: Awaiting Choice, In Queue, Already Tried, Nothing Found, Not Searched or Ignored.
 
 ## 6. Send a release
 

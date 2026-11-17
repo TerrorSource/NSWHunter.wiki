@@ -9,7 +9,7 @@ How the panel is locked, and the locks you can add. Everything on this page is u
 - [The container](#the-container)
 - [Reaching the panel from outside your home](#reaching-the-panel-from-outside-your-home)
 
-![Two-step login and the sessions, under Settings > General](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/security.png)
+![The login, two-step login and HTTPS, under Settings > General](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/security.png)
 
 ## The login
 
@@ -31,7 +31,7 @@ Authenticator, Aegis, 1Password, Bitwarden and the like).
 
 ![Setting up two-step login](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/two-step.png)
 
-1. **Settings > General > Two-Step Login > Set Up**.
+1. **Settings > General > Authenticator App > Set Up**, right under Current Password.
 2. Scan the QR code with the app, or type the key into it.
 3. Fill in the code the app shows, and **Switch On**.
 
