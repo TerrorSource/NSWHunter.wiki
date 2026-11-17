@@ -76,7 +76,8 @@ tries again.
 |---|---|
 | Queued or Downloading for a long time | Look in your download client |
 | "Downloaded, waiting for the library" | switch-library-manager-web has not seen it yet. Let it scan, or give its API key the Editor role so NSWHunter can ask for a scan |
-| "Downloaded, not seen in your library" | The files did not end up where the library reads. Check the category and the folder of the download client against the folders of switch-library-manager-web |
+| "Downloaded, import failed" | [Importing](Importing#when-it-cannot-be-done) is on and could not put the files in the folder of the game. The reason is under the release |
+| "Downloaded, not seen in your library" | The files did not end up where the library reads. Let NSWHunter put them there with [importing](Importing), or: Check the category and the folder of the download client against the folders of switch-library-manager-web |
 
 A download that failed is on **Activity > Blocklist** with the reason. See [After sending](After-sending).
 

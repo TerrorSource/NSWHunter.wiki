@@ -80,6 +80,8 @@ Once the scores match how updates are named on your indexers:
 - [Automatic download](Automatic-download) sends the best release of a game by itself, from the score you choose.
 - [Notifications](Notifications-and-Telegram) tell you what was sent, what arrived and what failed.
 - [DLC](DLC) is searched too when you switch it on.
+- [Importing](Importing) puts a finished download in the folder of its game, so it does not depend on where your
+  download client leaves it.
 
 ## 9. Lock it down and back it up
 

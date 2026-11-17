@@ -1,0 +1,108 @@
+NSWHunter can put a finished download in the folder of its game in your library, as **Completed Download Handling**
+does in Sonarr and Radarr. It is off until you switch it on, and without it NSWHunter touches no files of your games.
+
+- [What it does](#what-it-does)
+- [Setting it up](#setting-it-up)
+- [Which folder](#which-folder)
+- [Paths that differ per container](#paths-that-differ-per-container)
+- [Usenet and torrents](#usenet-and-torrents)
+- [When it cannot be done](#when-it-cannot-be-done)
+
+![Importing and Root Folders, under Settings > Media Management](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/root-folders.png)
+
+## What it does
+
+1. NSWHunter sends a release to your download client, as always.
+2. When the download is finished, the download client says where it is.
+3. NSWHunter takes the Switch files in it (NSP, NSZ, XCI, XCZ) and puts them in the folder of their game.
+4. It asks switch-library-manager-web to scan. Once the library has the update or DLC, the game leaves Wanted.
+
+Nothing is ever overwritten, and nothing is written outside a root folder. Files keep the names they came with.
+
+## Setting it up
+
+### 1. Give the container the two folders
+
+NSWHunter has to see the folder your download client downloads to, and the folder of your library. Add both under
+`volumes` in your compose file, next to the two that are there:
+
+```yaml
+    volumes:
+      - /path/to/nswhunter/data:/data
+      - /path/to/nswhunter/backup:/backup
+      - /path/to/downloads:/downloads
+      - /path/to/games/switch:/media/games/switch
+```
+
+The simplest is to use, on the right of the colon, **the same paths your download client and
+switch-library-manager-web use** for those folders in their own containers. Then nothing has to be translated.
+
+The user of the container (the `user:` line) has to be able to write in both folders.
+
+### 2. Add a root folder
+
+**Settings > Media Management > Root Folders > Add Root Folder**: the folder of your library in the container.
+
+| Field | What |
+|---|---|
+| **Path** | The folder of your library in this container, like `/media/games/switch` |
+| **Path in Switch-library-manager-web** | Only if that container has the same folder under another path, like `/mnt/roms`. Empty if it is the same |
+
+The table shows the free space of every root folder. Removing one only makes NSWHunter forget it: the folder stays.
+
+### 3. Switch it on
+
+**Settings > Media Management > Importing > Import Completed Downloads**, and **Save Changes**.
+
+**Remove Completed** is optional: after a usenet download was put in your library, it is taken out of the download
+client too, with what is left of its files.
+
+Try it with one download first, and look where the file ended up.
+
+## Which folder
+
+NSWHunter reads from your library where the files of a game are, and follows what is there:
+
+| What was downloaded | Where it goes |
+|---|---|
+| An update | Next to the newest update the game has. If it has none: next to the game itself |
+| A DLC | Next to the DLC the game has. If it has none: next to the game itself |
+| The game itself, from a bundle | Nowhere: your library has it already. It stays in the download |
+
+So a library with a folder per game and `Updates` and `DLC` folders in it keeps that shape, and so does one where
+everything of a game is in one folder.
+
+What a file is, is read from the title ID in its name. A file without one is taken for what the download was sent
+for.
+
+## Paths that differ per container
+
+Two programs can have the same folder under different paths. NSWHunter then has to be told.
+
+| What differs | Where to say it |
+|---|---|
+| Switch-library-manager-web has the library under another path than this container | **Path in Switch-library-manager-web** of the root folder |
+| The download client has its downloads under another path than this container | **Remote Path** (as the download client names the folder) and **Local Path** (the same folder in this container) of the download client, under Settings > Download Clients |
+
+## Usenet and torrents
+
+| | What happens to the file |
+|---|---|
+| **Usenet** (NZBGet, SABnzbd) | It is moved. On the same disk that takes no time; to another disk it is copied and then removed |
+| **Torrents** (qBittorrent, Transmission, uTorrent) | It is linked: one file in two places, taking the space of one. If the two folders are on different disks it is copied. The torrent goes on seeding, and is never removed |
+
+The download client of Prowlarr does not say where its downloads are, so what went through it cannot be imported.
+
+## When it cannot be done
+
+The Queue then says **Downloaded, import failed**, with the reason under the release and a button to try again. It
+is also tried again by itself every few minutes, and you get a notification (On Download Failure) once.
+
+| The Queue says | What to do |
+|---|---|
+| ... is not there in this container | The download folder is not a volume of the container, or under another path than the download client names. Add the volume, or fill in Remote Path and Local Path |
+| There are no Switch files in ... | The download is still packed. Switch unpacking on in your download client |
+| ... is not in a root folder | The files of this game are in a folder that no root folder covers. Add that folder as a root folder, or fill in its Path in Switch-library-manager-web |
+| ... is there already, with another size | A file with that name is in the folder of the game. Nothing is overwritten: look which of the two you want |
+| NSWHunter may not write ... | The user of the container has to own the library and the download folder, or be in their group |
+| There is no root folder yet | Add one under Settings > Media Management |

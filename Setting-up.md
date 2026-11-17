@@ -66,7 +66,7 @@ These have defaults that work.
 
 | Page | What is there |
 |---|---|
-| **Media Management** | [Automatic download](Automatic-download), how long to wait for the library and whether failed downloads are hidden ([After sending](After-sending)), how often to search ([Searching and API limits](Searching-and-API-limits)) and whether missing [DLC](DLC) is searched |
+| **Media Management** | [Automatic download](Automatic-download), [importing](Importing) and its root folders, how long to wait for the library and whether failed downloads are hidden ([After sending](After-sending)), how often to search ([Searching and API limits](Searching-and-API-limits)) and whether missing [DLC](DLC) is searched |
 | **Connect** | Besides the library: connections for [notifications](Notifications-and-Telegram) |
 | **General** | [Security](Security) (login, HTTPS, host names, two-step login, sessions), logging, and [backups](Backups) |
 | **UI** | Light or dark, the format of dates and times, and whether "3 hours ago" or the date is shown |

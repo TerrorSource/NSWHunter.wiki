@@ -12,6 +12,7 @@
 - [How a release is judged](How-a-release-is-judged)
 - [Automatic download](Automatic-download)
 - [After sending](After-sending)
+- [Importing](Importing)
 - [Searching and API limits](Searching-and-API-limits)
 - [DLC](DLC)
 - [Notifications and Telegram](Notifications-and-Telegram)

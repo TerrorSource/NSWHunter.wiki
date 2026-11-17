@@ -39,6 +39,7 @@ Docker container.
 - [How a release is judged](How-a-release-is-judged): which game, which version, and the score from 1 to 10
 - [Automatic download](Automatic-download): letting releases be sent by themselves, from a score you choose
 - [After sending](After-sending): following a download, removing it, and what happens when it fails
+- [Importing](Importing): having a finished download put in the folder of its game, with root folders as in Sonarr and Radarr
 - [Searching and API limits](Searching-and-API-limits): how often is searched, and what that costs your indexers
 - [DLC](DLC): missing DLC and DLC packs
 - [Notifications and Telegram](Notifications-and-Telegram): Telegram, Discord and Apprise, and choosing a release in Telegram

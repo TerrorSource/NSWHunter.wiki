@@ -27,6 +27,8 @@ Everything NSWHunter does, by subject. Each title links to the page that goes de
 - [Automatic download](Automatic-download) from a score you choose, or everything by hand.
 - Follows every download: progress in the Queue, and the next release when one fails. See [After sending](After-sending).
 - Keeps failed downloads out of the lists, and does not offer the same usenet release again from another indexer.
+- Optionally [puts a finished download in the folder of its game](Importing), as Sonarr and Radarr do, and never
+  overwrites a file or writes outside a root folder.
 - Asks switch-library-manager-web to scan when a download is done, so the update shows up sooner.
 - Removes a download from the queue, and if you want from the download client and onto the blocklist.
 

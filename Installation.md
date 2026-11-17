@@ -49,6 +49,11 @@ If you would rather have the container make the folders its own, leave out the `
 
 The container then starts as root, makes `PUID`:`PGID` the owner of `/data` and `/backup`, drops all root rights and runs NSWHunter as that user.
 
+## More folders, for importing
+
+To have finished downloads put in the folder of their game, the container also needs the download folder and your
+library as volumes. See [Importing](Importing).
+
 ## Ports
 
 | Port | For |

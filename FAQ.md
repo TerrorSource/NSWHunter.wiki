@@ -40,6 +40,11 @@ version, the base game). You can download it anyway. See [How a release is judge
 NSWHunter waits until your **library** has the update. That takes a scan of switch-library-manager-web, and the files
 have to end up in a folder the library reads. See [After sending](After-sending).
 
+## Can NSWHunter put the downloads in the right folder?
+
+Yes, if you switch it on: see [Importing](Importing). It works as Completed Download Handling does in Sonarr and
+Radarr, with root folders.
+
 ## How many API calls does it cost my indexer?
 
 One per round for the newest posts, and one per game per search by name. See
