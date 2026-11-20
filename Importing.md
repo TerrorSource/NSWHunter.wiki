@@ -62,21 +62,21 @@ if that container has the same folder under another path.
 
 The table shows the free space of every root folder. Removing one only makes NSWHunter forget it: the folder stays.
 
-### 3. Check the template and switch it on
+### 3. Check the template
 
 Under **Settings > Media Management > Importing**:
 
 | Setting | What |
 |---|---|
-| **Import Completed Downloads** | On |
+| **Import Completed Downloads** | On by default. Switch it off if your download client puts the files in your library itself |
 | **Folder Name Template** | The folder of a game in the root folder. Use the folder name template of **Organize** in switch-library-manager-web. The default is `{TITLE_NAME} [{TITLE_ID}]` |
 
-Then **Save Changes**.
+If you changed something, **Save Changes**.
 
-**Remove Completed** is optional: after a usenet download was put in your library, it is taken out of the download
+**Remove Completed** is on by default: after a usenet download was put in your library, it is taken out of the download
 client too, with what is left of its files.
 
-**Delete Empty Folders in Download Folder** is optional too: after the files of a download were moved to your
+**Delete Empty Folders in Download Folder** is on by default too: after the files of a download were moved to your
 library, the folder it came from is removed if nothing is left in it, with the empty folders inside it. A folder that
 still holds a file, like an `.nfo`, stays as it is. The folder all your downloads are in is never removed, and neither
 is the folder of a torrent, whose files stay there to go on seeding. With this on, the task **Rescan Download Folder**

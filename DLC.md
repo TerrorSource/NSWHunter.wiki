@@ -1,5 +1,5 @@
-By default NSWHunter only looks for updates. With **Missing DLC** on **Settings > Media Management** the DLC your
-library misses is searched as well.
+By default NSWHunter looks for updates and for the DLC your library misses. Switch **Missing DLC** off on
+**Settings > Media Management** to look for updates only.
 
 ![A game that misses an update and a DLC](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/game.png)
 

@@ -31,7 +31,7 @@ Once the update or DLC is in your library, the item leaves Wanted by itself and 
 ## The waiting time
 
 **Wait for the Library** on **Settings > Media Management** is how long a sent release may take to show up in your
-library: 30 minutes, 60 minutes (default), 2, 6 or 24 hours. While the download client is still downloading, the
+library: 30 minutes (default), 60 minutes, 2, 6 or 24 hours. While the download client is still downloading, the
 clock does not run.
 
 Scanning on request only works if the API key of switch-library-manager-web has the **Editor** role. With **Read

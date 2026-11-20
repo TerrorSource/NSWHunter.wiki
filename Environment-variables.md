@@ -38,14 +38,14 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 |---|---|---|
 | `SLM_URL`, `SLM_API_KEY` | empty | Settings > Connect: the library |
 | `AUTO_DOWNLOAD` | `off` | Media Management: `off`, or `5` to `10` |
-| `INCLUDE_DLC` | `false` | Media Management: Missing DLC |
+| `INCLUDE_DLC` | `true` | Media Management: Missing DLC |
 | `SEARCH_INTERVAL_HOURS` | `24` | Media Management: `6`, `12`, `24` or `48` |
-| `GRAB_WAIT_MINUTES` | `60` | Media Management: `30`, `60`, `120`, `360` or `1440` |
+| `GRAB_WAIT_MINUTES` | `30` | Media Management: `30`, `60`, `120`, `360` or `1440` |
 | `HIDE_FAILED_DOWNLOADS` | `true` | Media Management: Hide Failed Downloads |
-| `IMPORT_COMPLETED` | `false` | Media Management: Import Completed Downloads. The root folders are set in the panel only |
+| `IMPORT_COMPLETED` | `true` | Media Management: Import Completed Downloads. The root folders are set in the panel only |
 | `FOLDER_TEMPLATE` | `{TITLE_NAME} [{TITLE_ID}]` | Media Management: Folder Name Template |
-| `REMOVE_COMPLETED` | `false` | Media Management: Remove Completed |
-| `DELETE_EMPTY_FOLDERS` | `false` | Media Management: Delete Empty Folders in Download Folder |
+| `REMOVE_COMPLETED` | `true` | Media Management: Remove Completed |
+| `DELETE_EMPTY_FOLDERS` | `true` | Media Management: Delete Empty Folders in Download Folder |
 | `PANEL_USER` | `admin` | General: the username |
 | `PANEL_PASSWORD` | empty | General: the password, at least 8 characters. Empty: the first start makes one up |
 | `PANEL_HOSTS` | empty | General: extra host names, separated by commas |
