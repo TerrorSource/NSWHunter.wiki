@@ -80,6 +80,11 @@ tries again.
 | "Downloaded, import failed" | [Importing](Importing#when-it-cannot-be-done) is on and could not put the files in the folder of the game. The reason is under the release |
 | "Downloaded, not seen in your library" | The files did not end up where the library reads. Let NSWHunter put them there with [importing](Importing), or: Check the category and the folder of the download client against the folders of switch-library-manager-web |
 
+"The download link points into your own network": the indexer gave a link, or a link that leads on, to an address in
+your own network that is not the address of an indexer in the settings. NSWHunter does not follow it, so a hostile
+indexer cannot make it call other services of your network. If the indexer runs in your network and its links use
+another address than the one in its settings, put that address in the settings.
+
 A download that failed is on **Activity > Blocklist** with the reason. See [After sending](After-sending).
 
 ## HTTPS does not work
