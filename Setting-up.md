@@ -48,6 +48,11 @@ A usenet release goes to the first usenet client in the list that is switched on
 
 Give NSWHunter a category of its own (the default is `games`), so its downloads do not mix with others.
 
+**SABnzbd** checks after unpacking whether every file has an extension it knows. With its option *Deobfuscate final
+filenames* (on by default) it takes an unknown extension for an obfuscated one and renames the file, and `.nsp` is not
+on its list. Add `nsp, nsz, xci, xcz` to **Config > Special > ext_rename_ignore** in SABnzbd: it then leaves Switch
+files as they are.
+
 With **the download client of Prowlarr** NSWHunter cannot follow a download or remove it: only the time counts (see [After sending](After-sending)). It only takes usenet releases that a Prowlarr found.
 
 ## Cards
