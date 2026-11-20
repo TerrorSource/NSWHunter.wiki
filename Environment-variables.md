@@ -62,6 +62,8 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `UI_DATE_FORMAT` | `browser` | UI: `browser`, `iso`, `dmy`, `mdy` or `long` |
 | `UI_TIME_FORMAT` | `browser` | UI: `browser`, `24` or `12` |
 | `UI_RELATIVE_DATES` | `true` | UI: "3 hours ago" instead of the date |
+| `UI_LONG_DATE_FORMAT` | `browser` | UI: `browser`, `dmy` (Tuesday, 25 March, 2026) or `mdy` (Tuesday, March 25, 2026) |
+| `UI_COLOR_IMPAIRED` | `false` | UI: blue and orange instead of green and red |
 
 A password in an environment variable can be read by everyone who can see the settings of the container. The panel
 is the better place for it.
