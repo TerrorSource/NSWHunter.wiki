@@ -51,7 +51,9 @@ DLC, green for complete.
 The name of a game, anywhere in the panel, opens its page: its picture, the update you have and the latest, its DLC
 and its size. **Missing** lists the update and every DLC it misses, with the status and the best release of each.
 **History** lists what was sent, arrived and failed for this game. The toolbar has **Search Game**,
-**Interactive Search**, **Manual Import** and **Ignore**.
+**Interactive Search**, **Rescan Folder**, **Manual Import** and **Ignore**. **Rescan Folder** lets
+switch-library-manager-web scan its folders, waits until it is done and reads the game anew: use it after you put
+files in the folder of the game yourself. It needs an API key with the Editor role.
 
 The three buttons at the end of a row of **Missing** are for that one update or DLC: **Download** its best release,
 open **Interactive Search** at it, and **Ignore** it.
