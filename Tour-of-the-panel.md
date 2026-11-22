@@ -32,7 +32,7 @@ small picture comes from switch-library-manager-web.
 
 | Toolbar | What it does |
 |---|---|
-| **Add Game** | Looks for a game that is not in your library yet. See [New games](New-games) |
+| **Add Game** | Puts a game that is not in your library yet on the wishlist. See [Wishlist](Wishlist) |
 | **Update All** | Starts a round now |
 | **RSS Sync** | Looks at the newest posts of your indexers now |
 | **Search All** | Searches every game that misses something by name now |
@@ -52,8 +52,8 @@ DLC, green for complete.
 The name of a game, anywhere in the panel, opens its page: its picture, the update you have and the latest, its DLC
 and its size. **Missing** lists the update and every DLC it misses, with the status and the best release of each.
 **History** lists what was sent, arrived and failed for this game. The toolbar has **Search Game**,
-**Interactive Search**, **Rescan Folder**, **Manual Import** and **Ignore**; for a [new game](New-games),
-**Remove** instead of **Ignore**. **Rescan Folder** lets
+**Interactive Search**, **Rescan Folder**, **Manual Import** and **Ignore**; for a game of the
+[wishlist](Wishlist), **Remove** instead of **Ignore**. **Rescan Folder** lets
 switch-library-manager-web scan its folders, waits until it is done and reads the game anew: use it after you put
 files in the folder of the game yourself. It needs an API key with the Editor role.
 
@@ -92,7 +92,8 @@ release off the list, so it is offered again; the round arrow sends a failed one
 ![Wanted > Missing](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/wanted.png)
 
 Every game that misses an update or DLC. **Missing** shows them all, **Awaiting Choice** only the games with a release
-to decide on.
+to decide on. **Wishlist** shows the games that are not in your library yet, with **Add Game** in its toolbar and
+**Remove** in each row: see [Wishlist](Wishlist).
 
 | Toolbar | What it does |
 |---|---|
@@ -100,7 +101,7 @@ to decide on.
 | **Search Selected**, **Download Selected**, **Ignore Selected** | Do it for the games you ticked |
 | **Download All** | Sends the best release of every game that scores 9 or 10; bundles are left for a click of their own |
 | **Sort** | By score, name, newest release, number of releases, updates behind, missing DLC or last search |
-| **Filter** | All, Update Missing, DLC Missing, New Games, Awaiting Choice, Already Tried, In Queue, Ignored |
+| **Filter** | All, Update Missing, DLC Missing, Awaiting Choice, Already Tried, In Queue, Ignored |
 
 ## Interactive Search
 

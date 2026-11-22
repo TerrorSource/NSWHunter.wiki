@@ -2,7 +2,7 @@
 
 It does not download anything itself. It searches the indexers you set up for **updates and DLC of games that are
 already in your library**, and hands what you choose to your own download client. For those the base game is ruled
-out. It only looks for a game itself when you add it to its list with **Add Game**: see [New games](New-games).
+out. It only looks for a game itself when you put it on its wishlist with **Add Game**: see [Wishlist](Wishlist).
 NSWHunter contains no games, keys or copyrighted content.
 
 ## What do I need to run it?

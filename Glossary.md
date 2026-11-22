@@ -5,8 +5,8 @@ The words the panel and this wiki use, in plain words.
 | Term | Meaning |
 |---|---|
 | **Title ID** | The number of a game on the Switch, 16 characters, like `0100ABCD0000A000`. The update of that game ends in `800`, its DLC have numbers of their own |
-| **Base game** | The game itself, version 0. NSWHunter only looks for it for a [new game](New-games) |
-| **New game** | A game that is not in your library yet, added with **Add Game** to be looked for. See [New games](New-games) |
+| **Base game** | The game itself, version 0. NSWHunter only looks for it for a game on the [wishlist](Wishlist) |
+| **Wishlist** | The games that are not in your library yet, added with **Add Game** to be looked for. See [Wishlist](Wishlist) |
 | **Update** | A newer version of a game. Nintendo numbers them internally in steps of 65536: `v65536` is update 1, `v131072` update 2 |
 | **Internal version** | That number: `v131072`. Certain, because the library has the same numbers |
 | **Visible version** | The version a player sees, like `1.7.1`. Says nothing by itself about which update it is |
