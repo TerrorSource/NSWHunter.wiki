@@ -69,7 +69,9 @@ Releases of a game that do not take part are under **ruled out** in Interactive 
 platform, not newer than your own version, the base game. The arrow sends one anyway: you may know better.
 
 Releases that an indexer filed under another console (PS4, Xbox, Wii and so on), that have another platform in the
-name, or that are for the Switch 2, are always ruled out.
+name, or that are for the Switch 2, are always ruled out. So are PC releases and repacks: a title that does not name
+the Switch, with a PC word in it (PC, Win64, GOG, Steam, Repack and so on) or by a group that releases for the PC only
+(RELOADED, CODEX, ElAmigos, FitGirl, DODI and so on).
 
 ## The order of releases
 
