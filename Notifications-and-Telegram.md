@@ -27,9 +27,9 @@ Each connection is only told what is ticked.
 | Trigger | When |
 |---|---|
 | **On Grab** | A release was sent automatically |
-| **On Arrival** | What was sent is in your library |
+| **On Arrival** | What was sent is in your library, or a game of the wishlist is |
 | **On Download Failure** | A download failed, did not arrive, or was downloaded but never seen in the library |
-| **On Manual Interaction Required** | Releases await your choice |
+| **On Manual Interaction Required** | Releases await your choice; and once per game, releases were found for a game of the wishlist |
 | **On Health Issue** | A round did not finish |
 
 A release you send yourself gives no **On Grab**: you were there.

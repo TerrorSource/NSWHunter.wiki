@@ -29,6 +29,7 @@ The repository has an [example file](https://github.com/TerrorSource/NSWHunter/b
 | `MAX_GRABS_PER_RUN` | `10` | At most this many releases are sent by themselves per round |
 | `PROWLARR_INDEXER_IDS` | empty | Use only these indexers of Prowlarr (their IDs, separated by commas). Empty is all of them |
 | `TITLEDB_VERSIONS_URL` | two addresses | Where the list of every update with its date comes from. Several addresses, separated by commas: the first one that answers. Empty: do not use it |
+| `TITLEDB_TITLES_URL` | the list of switch-library-manager-web | Where the names, pictures and release dates of all games come from, for Add Game: `titles.json`, compressed with zstd or not. Fetched once a week. Empty: Add Game searches your indexers by name |
 
 See [Searching and API limits](Searching-and-API-limits) and [Automatic download](Automatic-download).
 
@@ -38,6 +39,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 |---|---|---|
 | `SLM_URL`, `SLM_API_KEY` | empty | Settings > Connect: the library |
 | `AUTO_DOWNLOAD` | `off` | Media Management: `off`, or `5` to `10` |
+| `AUTO_WISHLIST` | `false` | Media Management: Automatic Download for the Wishlist |
 | `INCLUDE_DLC` | `true` | Media Management: Missing DLC |
 | `SEARCH_INTERVAL_HOURS` | `24` | Media Management: `6`, `12`, `24` or `48` |
 | `GRAB_WAIT_MINUTES` | `30` | Media Management: `30`, `60`, `120`, `360` or `1440` |
