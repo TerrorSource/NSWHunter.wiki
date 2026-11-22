@@ -97,7 +97,7 @@ to decide on. **Wishlist** shows the games that are not in your library yet, wit
 
 | Toolbar | What it does |
 |---|---|
-| **Search All** | Searches every game that misses something by name now |
+| **Search All** | Searches every game that misses something by name now; on **Wishlist** only the games of the wishlist |
 | **Search Selected**, **Download Selected**, **Ignore Selected** | Do it for the games you ticked |
 | **Download All** | Sends the best release of every game that scores 9 or 10; bundles are left for a click of their own |
 | **Sort** | By score, name, newest release, number of releases, updates behind, missing DLC or last search |
