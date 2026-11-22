@@ -15,6 +15,7 @@
 - [Importing](Importing)
 - [Searching and API limits](Searching-and-API-limits)
 - [DLC](DLC)
+- [New games](New-games)
 - [Notifications and Telegram](Notifications-and-Telegram)
 - [Security](Security)
 - [Backups](Backups)

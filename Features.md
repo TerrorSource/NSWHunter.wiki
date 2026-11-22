@@ -8,6 +8,8 @@ Everything NSWHunter does, by subject. Each title links to the page that goes de
 - Looks at the newest posts of your indexers every round, and searches every game that misses something by name on a
   schedule you choose. See [Searching and API limits](Searching-and-API-limits).
 - Optionally searches missing [DLC](DLC) too, per DLC and as DLC packs.
+- Looks for games that are not in your library yet, from a list of your own: **Add Game** finds them by name on your
+  indexers. See [New games](New-games).
 - Only the first Nintendo Switch: releases for the Switch 2 and for other consoles are ruled out.
 
 ## [Judging releases](How-a-release-is-judged)

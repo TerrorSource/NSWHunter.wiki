@@ -87,7 +87,8 @@ Try it with one download first, and look where the file ended up.
 
 ## Which folder
 
-The **Folder Name Template** names the folder of a game in the root folder.
+The **Folder Name Template** names the folder of a game in the root folder. A [new game](New-games) gets a new
+folder by it, in the first root folder.
 
 | Placeholder | Value |
 |---|---|

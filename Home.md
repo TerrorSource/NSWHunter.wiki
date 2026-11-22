@@ -5,8 +5,8 @@ Docker container.
 
 > [!IMPORTANT]
 > NSWHunter contains **no games, no keys and no copyrighted content**. It searches the indexers **you** set up and
-> hands what **you** choose to your own download client. It only looks for updates and DLC of games that are already in
-> your library, and only for the first Nintendo Switch.
+> hands what **you** choose to your own download client. It looks for updates and DLC of games that are already in
+> your library, and for the games you add to its list yourself, and only for the first Nintendo Switch.
 
 ![Wanted: every game that misses an update or DLC, with the best release that was found](https://raw.githubusercontent.com/wiki/TerrorSource/NSWHunter/images/wanted.png)
 
