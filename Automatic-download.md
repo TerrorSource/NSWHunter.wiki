@@ -17,7 +17,7 @@ The [score](How-a-release-is-judged#the-score) is the chance from 1 to 10 that a
 
 - Per game the **best** release is sent, once. If it fails, the next one gets its turn (see [After sending](After-sending)).
 - **Bundles** (base game with update) are never sent by themselves, unless you set `AUTO_BUNDLES=true`.
-- A game of the [wishlist](Wishlist) is never sent by itself, unless **Automatic Download for the Wishlist** is on.
+- A game of the [wishlist](Wishlist) is never sent by itself, unless **Automatic Download for the Wishlist** is on. With it on, a game goes out right after it is added and searched, not in the next round.
 - Per round at most 10 releases are sent (`MAX_GRABS_PER_RUN`), so a mistake stays small.
 - A release that goes out by itself in the next round is marked **automatic** in Interactive Search.
 - What you **ignore** is never sent.
