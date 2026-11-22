@@ -47,7 +47,10 @@ Choice** too. It is searched like any other game: in the searches by name, and i
 - Rest the pointer on **Last Search** to see when the next automatic search is.
 
 A release of the game itself scores high, and so does a bundle of the game with its update or DLC: both hold the game.
-An update or DLC on its own is ruled out, as is a release for another platform or the Switch 2. A release that names
+An update or DLC on its own is ruled out, as is a release for another platform, the PC or the Switch 2. Also ruled out
+are a demo, a release that does not say it is for the Switch (NSW, Switch, eShop, NSP, XCI or a title ID), and one that
+fits a longer name of another game in the list of all games: "Double Dragon Gaiden" is not "Double Dragon". Another
+edition of the same game ("Special Edition", "Complete", "Deluxe") is not another game. A release that names
 neither update nor DLC is probably the game, and scores a little lower; one with a version above 1.0.0 and no word
 "update" can be an update, and scores lower still. See [How a release is judged](How-a-release-is-judged).
 
