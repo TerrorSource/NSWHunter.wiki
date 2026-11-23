@@ -79,8 +79,9 @@ Radarr. Both are on by default:
 
 - **Remove Completed**: after a download was put in your library, it is taken out of the download client too, with what
   is left of its files.
-- **Remove Failed**: a download that failed is taken out of the download client, with its files. The next release gets
-  its turn either way.
+- **Remove Failed**: a download that failed is taken out of the download client, with its files. NZBGet leaves the
+  folder of such a download on the disk: NSWHunter deletes it, but only a folder inside the folder of finished downloads
+  of that client. The next release gets its turn either way.
 
 A torrent is never removed: it goes on seeding.
 
