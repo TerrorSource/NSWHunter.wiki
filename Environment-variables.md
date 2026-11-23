@@ -38,6 +38,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | Variable | Default | In the panel |
 |---|---|---|
 | `SLM_URL`, `SLM_API_KEY` | empty | Settings > Connect: the library |
+| `SLM_WISHLIST` | `true` | Settings > Connect: Use Wishlist from Switch-library-manager-web |
 | `AUTO_DOWNLOAD` | `off` | Media Management: `off`, or `5` to `10` |
 | `AUTO_WISHLIST` | `false` | Media Management: Automatic Download for the Wishlist |
 | `MIN_GAME_MB` | `20` | Media Management: Minimum Size of a Game. A release of a whole game for the wishlist under this many MB is ruled out; `0` = no minimum |

@@ -2,6 +2,7 @@ NSWHunter can also look for a game that is not in your library yet: the games of
 
 - [Adding a game](#adding-a-game)
 - [Adding a list](#adding-a-list)
+- [The wishlist of switch-library-manager-web](#the-wishlist-of-switch-library-manager-web)
 - [What is looked for](#what-is-looked-for)
 - [When it is found](#when-it-is-found)
 - [When it is in your library](#when-it-is-in-your-library)
@@ -34,6 +35,17 @@ with the name after it. Click **Add All**.
   click **Add All** again, or look the game up with **Search by Name**.
 - At most 50 lines at a time. The games that were added are searched one after the other, with the pause between two
   searches by name.
+
+## The wishlist of switch-library-manager-web
+
+switch-library-manager-web has a wishlist of its own: the hearts on its Missing Games page. With **Use Wishlist from
+Switch-library-manager-web** on (Settings > Connect, the library; on by default), NSWHunter looks for those games too,
+together with its own wishlist. It reads that wishlist each time it reads the library. This needs version 2.0.22 or
+later of switch-library-manager-web; an older version has no wishlist to read, and nothing changes.
+
+Such a game is added and removed in switch-library-manager-web, with the heart: its **Remove** button here is greyed
+out. A game you take off the wishlist there leaves the wishlist here without a notification. A game for the Switch 2 is
+left out.
 
 ## What is looked for
 
@@ -78,4 +90,5 @@ every other game.
 ## Removing a game
 
 **Remove** in its row of the wishlist, or in the toolbar of the page of the game, stops looking for it. What was found for it goes too. A game that
-is in the queue has to come out of the queue first.
+is in the queue has to come out of the queue first. A game of the wishlist of switch-library-manager-web is removed
+there.
