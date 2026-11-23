@@ -18,7 +18,10 @@ does in Sonarr and Radarr. It is off until you switch it on, and without it NSWH
 2. When the download is finished, the download client says where it is.
 3. NSWHunter takes the Switch files in it (NSP, NSZ, XCI, XCZ) and puts them in the folder of their game, which is
    named by the **Folder Name Template**. A Switch file with one more ending, such as `game.nsp.hdf`, comes in
-   without it, as `game.nsp`.
+   without it, as `game.nsp`. A download that holds no Switch file but a RAR archive (`game.rar` with `game.r00` and
+   on, or `game.part1.rar` and on) is unpacked first: some releases have a RAR inside the RAR, and a download client
+   unpacks only once. It is unpacked in a hidden folder and moved next to the archive when it is complete, so a half
+   unpacked file is never imported. An archive that cannot be unpacked is not tried again until it changes.
 4. It asks switch-library-manager-web to scan. Once the library has the update or DLC, the game leaves Wanted.
 
 Nothing is ever overwritten, and nothing is written outside a root folder. Files keep the names they came with:
@@ -173,7 +176,7 @@ library, and why the others were not. If the folder of a download is somewhere N
 |---|---|
 | ... is not there in this container | The download folder is not a volume of the container, or under another path than the download client names. Add the volume, or fill in Remote Path and Local Path |
 | ... is gone: it was removed or moved after the download | The folder of the download is not there, but the folder above it is: the download was deleted or moved by hand. Download it again with Retry, bring the files in with Manual Import, or remove it from the Queue |
-| There are no Switch files in ... | The message says what the folder holds. Parts of an archive (`.rar`, `.r00`): the download is still packed, so let your download client unpack, or unpack it by hand and run the task Rescan Download Folder. An empty folder: its files were moved already |
+| There are no Switch files in ... | The message says what the folder holds. Parts of an archive (`.rar`, `.r00`) that NSWHunter could not unpack: the message says why (a missing volume, a password). Let your download client unpack, or unpack it by hand and run the task Rescan Download Folder. An empty folder: its files were moved already |
 | ... no longer has this download in its list | The download was taken out of the history of the download client, and no folder named after the release was found where its other downloads are. Move the files by hand, and remove the download from the Queue |
 | ... is not in a root folder | Only without a Folder Name Template: the files of this game are in a folder that no root folder covers. Add that folder as a root folder, or fill in its Path in Switch-library-manager-web |
 | ... is there already, with another size | A file with that name is in the folder of the game. Nothing is overwritten: look which of the two you want |
