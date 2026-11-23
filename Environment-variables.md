@@ -47,8 +47,9 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `HIDE_FAILED_DOWNLOADS` | `true` | Media Management: Hide Failed Downloads |
 | `IMPORT_COMPLETED` | `true` | Media Management: Import Completed Downloads. The root folders are set in the panel only |
 | `FOLDER_TEMPLATE` | `{TITLE_NAME} [{TITLE_ID}]` | Media Management: Folder Name Template |
-| `REMOVE_COMPLETED` | `true` | Media Management: Remove Completed |
 | `DELETE_EMPTY_FOLDERS` | `true` | Media Management: Delete Empty Folders in Download Folder |
+| `CLEANUP_EXTENSIONS` | `.nfo, .jpg, .jpeg, .png, .sfv, .txt, .url, .par2, sample` | Media Management: Cleanup File Extensions |
+| `REMOVE_COMPLETED` | `true` | Only for a download client saved by a version before 3.22: its Remove Completed. Since then a setting of each client |
 | `PANEL_USER` | `admin` | General: the username |
 | `PANEL_PASSWORD` | empty | General: the password, at least 8 characters. Empty: the first start makes one up |
 | `PANEL_HOSTS` | empty | General: extra host names, separated by commas |

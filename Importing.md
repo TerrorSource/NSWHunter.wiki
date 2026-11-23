@@ -74,12 +74,25 @@ Under **Settings > Media Management > Importing**:
 
 If you changed something, **Save Changes**.
 
-**Remove Completed** is on by default: after a usenet download was put in your library, it is taken out of the download
-client too, with what is left of its files.
+Each usenet download client has **Completed Download Handling** in its own form (Settings > Download Clients), as in
+Radarr. Both are on by default:
+
+- **Remove Completed**: after a download was put in your library, it is taken out of the download client too, with what
+  is left of its files.
+- **Remove Failed**: a download that failed is taken out of the download client, with its files. The next release gets
+  its turn either way.
+
+A torrent is never removed: it goes on seeding.
+
+**Cleanup File Extensions** (under File Management): once the Switch files of a download were moved to your library,
+these files are removed from the folder it came from. The default is
+`.nfo, .jpg, .jpeg, .png, .sfv, .txt, .url, .par2, sample`: an ending like `.nfo`, or a word like `sample`, which also
+takes the files in a folder `Sample`. A Switch file is never removed, nor anything of a torrent. Empty: nothing is
+removed.
 
 **Delete Empty Folders in Download Folder** is on by default too: after the files of a download were moved to your
 library, the folder it came from is removed if nothing is left in it, with the empty folders inside it. A folder that
-still holds a file, like an `.nfo`, stays as it is. The folder all your downloads are in is never removed, and neither
+still holds a file that is not in Cleanup File Extensions stays as it is. The folder all your downloads are in is never removed, and neither
 is the folder of a torrent, whose files stay there to go on seeding. With this on, the task **Rescan Download Folder**
 also removes the empty folders that earlier downloads left: only a folder without a single file in it, and not one
 that changed in the last ten minutes.
