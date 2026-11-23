@@ -87,8 +87,9 @@ A torrent is never removed: it goes on seeding.
 **Cleanup File Extensions** (under File Management): once the Switch files of a download were moved to your library,
 these files are removed from the folder it came from. The default is
 `.nfo, .jpg, .jpeg, .png, .sfv, .txt, .url, .par2, sample`: an ending like `.nfo`, or a word like `sample`, which also
-takes the files in a folder `Sample`. A Switch file is never removed, nor anything of a torrent. Empty: nothing is
-removed.
+takes the files in a folder `Sample`. The parts of a RAR archive (`.rar`, `.r00` to `.r99`) go too: a Switch file came
+out of the folder, so the archive was unpacked, by the download client or by you. A Switch file is never removed, nor
+anything of a torrent. Empty: nothing is removed.
 
 **Delete Empty Folders in Download Folder** is on by default too: after the files of a download were moved to your
 library, the folder it came from is removed if nothing is left in it, with the empty folders inside it. A folder that
