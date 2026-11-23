@@ -40,6 +40,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `SLM_URL`, `SLM_API_KEY` | empty | Settings > Connect: the library |
 | `AUTO_DOWNLOAD` | `off` | Media Management: `off`, or `5` to `10` |
 | `AUTO_WISHLIST` | `false` | Media Management: Automatic Download for the Wishlist |
+| `MIN_GAME_MB` | `20` | Media Management: Minimum Size of a Game. A release of a whole game for the wishlist under this many MB is ruled out; `0` = no minimum |
 | `INCLUDE_DLC` | `true` | Media Management: Missing DLC |
 | `SEARCH_INTERVAL_HOURS` | `24` | Media Management: `6`, `12`, `24` or `48` |
 | `GRAB_WAIT_MINUTES` | `30` | Media Management: `30`, `60`, `120`, `360` or `1440` |
