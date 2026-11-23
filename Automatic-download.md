@@ -20,6 +20,7 @@ The [score](How-a-release-is-judged#the-score) is the chance from 1 to 10 that a
 - A game of the [wishlist](Wishlist) is never sent by itself, unless **Automatic Download for the Wishlist** is on. With it on, a game goes out right after it is added and searched, not in the next round.
 - In a round, a release goes out right after its game was searched, not after the searches of every other game.
 - Per round at most 10 releases are sent (`MAX_GRABS_PER_RUN`), so a mistake stays small.
+- If an indexer does not give the NZB or torrent of a release (a limit, HTTP 429), that release is tried again in the next round and the others still go out. If the download client refuses, nothing more is sent in that round.
 - A release that goes out by itself in the next round is marked **automatic** in Interactive Search.
 - What you **ignore** is never sent.
 
