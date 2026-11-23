@@ -13,7 +13,7 @@ which version, and what kind of release.
 
 | Question | How it is answered |
 |---|---|
-| **Which game** | A title ID (`0100ABCD0000A800`) is decisive. Otherwise the name of the game must be in the title as a whole. If a sequel number follows it (`Ember Halls II`), it is another game. Other extra words make it a doubtful case |
+| **Which game** | A title ID (`0100ABCD0000A800`) is decisive. Otherwise the name of the game must be in the title as a whole. If a sequel number follows it (`Ember Halls II`), it is another game, and so is a longer name of another game in the list of all games (`Double Dragon Gaiden` is not `Double Dragon`; another edition, like `Special Edition`, is the same game). Other extra words make it a doubtful case |
 | **Which version** | An internal number (`v131072`) is compared directly with the update you have and the latest one. A visible version (`v1.7.1`) is translated with the version ladder |
 | **What it is** | DLC only, the base game (`v0`, `1.0.0`) and versions you already have are ruled out. A bundle (base game with update) stays a candidate, but ranks lower. For a game on the [wishlist](Wishlist) it is the other way round: the game itself and a bundle are wanted, an update or DLC alone is ruled out |
 

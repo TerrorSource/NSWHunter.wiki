@@ -84,6 +84,8 @@ last used. The cross logs one out; **Log Out All Other Sessions** logs out every
 
 - They never go back to the browser. An empty field in a form means: keep what is there.
 - A key or password is only sent to the address it was saved for. If you change an address, you fill in its key again.
+- The **API Key** under **Settings > General** is the one exception: it is shown, so you can copy it to Prowlarr. With
+  it Prowlarr can only add, change and remove indexers, nothing else. Empty the field and save for a new one.
 - They are in `settings.json` in the config folder, readable for the user of the container only, and in every backup. Give the
   backups a password: see [Backups](Backups).
 - The page runs only its own script, loads nothing from elsewhere, and cannot be shown inside another page.

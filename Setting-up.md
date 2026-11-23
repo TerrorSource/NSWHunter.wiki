@@ -33,6 +33,27 @@ The Switch has no category of its own on most indexers. Releases that an indexer
 
 Torrents are only searched when a torrent client is switched on.
 
+### Or the other way round: Prowlarr puts its indexers in NSWHunter
+
+Prowlarr keeps the indexers of its apps in step with its own. It has no NSWHunter, but NSWHunter answers as Radarr
+does, so it is added as one:
+
+1. In NSWHunter, copy the **API Key** under **Settings > General > Security**.
+2. In Prowlarr, **Settings > Apps > +**, choose **Radarr**.
+3. **Prowlarr Server**: the address at which NSWHunter reaches Prowlarr. **Radarr Server**: the address of NSWHunter,
+   like `http://nas:3033`. **API Key**: the key of step 1.
+4. Show the advanced settings, and set **Sync Categories** to **Console** and its subcategories. Radarr's own movie
+   categories bring nothing for the Switch.
+5. **Test**, then **Save**.
+
+Each indexer of Prowlarr then shows up under **Settings > Indexers** as a Newznab or Torznab indexer, with "(Prowlarr)"
+after its name, and searches through Prowlarr. Prowlarr adds, changes and removes them from then on. Remove the
+indexer of the type **Prowlarr** in NSWHunter, or every search goes out twice.
+
+Prowlarr reaches NSWHunter by an IP address or a name inside your home network; any other name has to be under
+**Host Names** (see [Security](Security#host-names)). A new **API Key** (empty the field and save) has to be put in
+Prowlarr too.
+
 ## 3. A download client (Settings > Download Clients)
 
 | Type | For | What to fill in |

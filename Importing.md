@@ -128,6 +128,8 @@ With the default, `{TITLE_NAME} [{TITLE_ID}]`, the update and the DLC of *Some G
   the spaces one by one.
 - The template needs `{TITLE_NAME}` or `{TITLE_ID}`, and is the name of one folder, without a slash.
 - The game itself, from a bundle, goes nowhere: your library has it already. It stays in the download.
+- A file with the title ID of another game in its name goes nowhere either: it stays in the download. A
+  "Double Dragon Gaiden" update is no update of "Double Dragon", whatever the release was sent for.
 
 What a file is, is read from the title ID in its name. A file without one is taken for what the download was sent
 for.

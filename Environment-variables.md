@@ -54,6 +54,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `PANEL_USER` | `admin` | General: the username |
 | `PANEL_PASSWORD` | empty | General: the password, at least 8 characters. Empty: the first start makes one up |
 | `PANEL_HOSTS` | empty | General: extra host names, separated by commas |
+| `API_KEY` | made up at the first start | General: API Key, with which Prowlarr puts its indexers in NSWHunter |
 | `SSL_ENABLED` | `false` | General: Enable HTTPS |
 | `SSL_PORT` | `3443` | General: HTTPS Port |
 | `SSL_CERT_PATH`, `SSL_KEY_PATH` | empty | General: the certificate and its key |
