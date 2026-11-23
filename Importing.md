@@ -17,7 +17,8 @@ does in Sonarr and Radarr. It is off until you switch it on, and without it NSWH
 1. NSWHunter sends a release to your download client, as always.
 2. When the download is finished, the download client says where it is.
 3. NSWHunter takes the Switch files in it (NSP, NSZ, XCI, XCZ) and puts them in the folder of their game, which is
-   named by the **Folder Name Template**.
+   named by the **Folder Name Template**. A Switch file with one more ending, such as `game.nsp.hdf`, comes in
+   without it, as `game.nsp`.
 4. It asks switch-library-manager-web to scan. Once the library has the update or DLC, the game leaves Wanted.
 
 Nothing is ever overwritten, and nothing is written outside a root folder. Files keep the names they came with:
