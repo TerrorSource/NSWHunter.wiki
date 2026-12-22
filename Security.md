@@ -73,7 +73,8 @@ The panel answers to an IP address and to names that only exist inside a home ne
 a name of its own at your server.
 
 If you open the panel by a domain name, behind a reverse proxy for example, fill that name in under **Host Names**
-(several separated by commas), or in the variable `PANEL_HOSTS`.
+(several separated by commas), or in the [variable](Environment-variables) `PANEL_HOSTS` of the container. The names in the variable always
+work, so use that one if you can only reach the panel by that domain name.
 
 ## Sessions
 

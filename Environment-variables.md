@@ -53,7 +53,7 @@ See [Searching and API limits](Searching-and-API-limits) and [Automatic download
 | `REMOVE_COMPLETED` | `true` | Only for a download client saved by a version before 3.22: its Remove Completed. Since then a setting of each client |
 | `PANEL_USER` | `admin` | General: the username |
 | `PANEL_PASSWORD` | empty | General: the password, at least 8 characters. Empty: the first start makes one up |
-| `PANEL_HOSTS` | empty | General: extra host names, separated by commas |
+| `PANEL_HOSTS` | empty | General: extra host names, separated by commas. These always work, also when other names are saved in the panel |
 | `API_KEY` | made up at the first start | General: API Key, with which Prowlarr puts its indexers in NSWHunter |
 | `SSL_ENABLED` | `false` | General: Enable HTTPS |
 | `SSL_PORT` | `3443` | General: HTTPS Port |

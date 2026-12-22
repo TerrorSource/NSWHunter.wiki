@@ -29,7 +29,7 @@ Read its log: **Containers > nswhunter > Logs** in Portainer, or `docker logs ns
 | What you see | What to do |
 |---|---|
 | The browser cannot connect | Is port 3033 published (`- 3033:3033`), and not taken by something else on the server? |
-| "NSWHunter does not answer to the name ..." | You opened it by a domain name. Open it by its IP address and add the name under **Settings > General > Host Names**, or set `PANEL_HOSTS`. See [Security](Security#host-names) |
+| "NSWHunter does not answer to the name ..." | You opened it by a domain name. Open it by its IP address and add the name under **Settings > General > Host Names**, or set `PANEL_HOSTS` in the compose file if you cannot reach the IP address. See [Security](Security#host-names) |
 | "This request comes from another site" | A reverse proxy changes the host name on the way. Let it pass the `Host` header on unchanged |
 
 ## I cannot log in
