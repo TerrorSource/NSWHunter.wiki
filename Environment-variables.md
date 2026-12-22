@@ -24,7 +24,7 @@ The repository has an [example file](https://github.com/TerrorSource/NSWHunter/b
 | `WATCH_SECONDS` | `120` | How often the download clients are asked how the downloads are doing |
 | `BACKLOG_PER_RUN` | `0` | At most this many games are searched by name per round; 0 is no limit |
 | `SEARCH_DELAY_SECONDS` | `3` | The pause between two searches by name |
-| `SEARCH_BY_TITLE_ID` | `false` | Also search by title ID per game. Doubles the number of API calls |
+| `SEARCH_BY_TITLE_ID` | `false` | Search every game by title ID too, also when its name finds releases. Doubles the number of API calls |
 | `AUTO_BUNDLES` | `false` | Also send bundles (base game with update) by themselves |
 | `MAX_GRABS_PER_RUN` | `10` | At most this many releases are sent by themselves per round |
 | `PROWLARR_INDEXER_IDS` | empty | Use only these indexers of Prowlarr (their IDs, separated by commas). Empty is all of them |

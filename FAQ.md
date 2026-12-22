@@ -48,7 +48,7 @@ Radarr, with root folders.
 
 ## How many API calls does it cost my indexer?
 
-One per round for the newest posts, and one per game per search by name. See
+One per round for the newest posts, and one per game per search by name, or a few when its name finds nothing. See
 [Searching and API limits](Searching-and-API-limits#how-many-api-calls).
 
 ## Can I use it without a login?
@@ -65,7 +65,8 @@ is what the browser says; the connection is encrypted all the same. See [Securit
 | In `/config` | What |
 |---|---|
 | `settings.json` | The settings, with their keys and passwords |
-| `state.json` | What was found, sent, rejected and ignored, and the history |
+| `state.json` | What was found, sent, rejected and ignored |
+| `history.json` | The Events and the History |
 | `sessions.json` | Who is logged in (only hashes) |
 | `logs/` | A log file per day |
 | `covers/` | The small pictures of the games |
@@ -74,8 +75,8 @@ is what the browser says; the connection is encrypted all the same. See [Securit
 
 ## How do I start over?
 
-Stop the container, delete `state.json` in the config folder and start it again. The settings stay; everything that was found and
-decided is forgotten.
+Stop the container, delete `state.json` and `history.json` in the config folder and start it again. The settings stay; everything that
+was found and decided is forgotten.
 
 ## I forgot my password, or lost my phone
 

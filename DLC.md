@@ -16,16 +16,19 @@ By default NSWHunter looks for updates and for the DLC your library misses. Swit
 |---|---|
 | The title ID of the DLC | 10 |
 | The name of the DLC | Usually 8 |
-| No DLC by name ("DLC Pack", "All DLC") | Low, around 5: nothing says which DLC are in it |
+| Every DLC of the game ("All DLC", or "+ 12 DLC" for a game with 12) | Usually 8 |
+| No DLC by name ("DLC Pack", "Season Pass") | Low, around 5: nothing says which DLC are in it |
 | A "DLC Unlocker" | 3: a small file that opens DLC, which your library may not count as the DLC it misses |
 
 If a game has several DLC with almost the same name ("In-Game Commentary - Dutch", "... - Spanish"), a release
-belongs to the DLC it names best and is ruled out for the others.
+belongs to the DLC it names best and is ruled out for the others. A release that names more than one DLC as a whole
+counts for each of them, and is downloaded once.
 
 ## DLC packs
 
 A release that names no DLC is listed once per game, under **DLC pack (for all missing DLC of this game)**. A pack is
-not offered while every missing DLC of the game is already on its way: it would bring the same.
+not offered while every missing DLC of the game is already on its way: it would bring the same. The other way around,
+the DLC of a game are covered while a pack is on its way.
 
 A **DLC unlocker** is listed there too, as a kind of its own. It is never sent by automatic download or by Download
 All: only with a click on that release.

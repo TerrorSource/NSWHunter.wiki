@@ -25,12 +25,22 @@ bar says how many were left out.
 
 Every game that misses something is searched by name once per **Automatic Search** period, which you set on
 **Settings > Media Management**: every 6, 12, 24 (default) or 48 hours. Games that are ignored or already in the
-queue are skipped.
+queue are skipped. Three games are searched at the same time.
+
+- A game that misses something new (an update came out, or its last release failed) is searched in the next round.
+- A game for which nothing new is found waits twice as long each time, up to a week. The newest posts are still held
+  against it every round.
+
+If the name of a game finds nothing for something it misses, NSWHunter searches in other ways right after that: the
+name with "nsw", the title IDs of what is missing, and the name without its subtitle. At most four of these per game
+per turn; the others take the next turns.
 
 ## How many API calls
 
-A search by name costs **one API call per indexer per game**. With Prowlarr that is one call to Prowlarr, which asks
-each of its indexers.
+A search by name costs **one API call per indexer per game**, and up to four more for a game whose name finds nothing.
+With Prowlarr that is one call to Prowlarr, which asks each of its indexers.
+
+The table is for one call per game at every period. As a game without news waits longer each time, it soon gets less.
 
 | Games that miss something | Indexers | Every 6 hours | Every 24 hours | Every 48 hours |
 |---|---|---|---|---|
@@ -46,7 +56,7 @@ Three [environment variables](Environment-variables) spread the load further:
 |---|---|
 | `BACKLOG_PER_RUN` | At most this many games are searched by name per round; the rest follow in the next rounds |
 | `SEARCH_DELAY_SECONDS` | The pause between two searches by name (default 3) |
-| `SEARCH_BY_TITLE_ID` | Also search by title ID per game, which doubles the calls |
+| `SEARCH_BY_TITLE_ID` | Search every game by title ID too, also when its name finds releases; that doubles the calls |
 
 ## Searching by hand
 
